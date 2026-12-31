@@ -143,3 +143,14 @@ Source Record: UN Conciliation Commission for Palestine – Fourth Progress Repo
 - Limitations / caveats: The report documents negotiations and diplomatic efforts; it does not establish that a final settlement was achieved.
 - Verification status: Verified against the original UN report.
 - Official URL: https://digitallibrary.un.org/record/1327937
+Source Record: UN Conciliation Commission for Palestine – Fifth Progress Report (A/1252)
+
+- Organization: United Nations Conciliation Commission for Palestine.
+- Document symbol: A/1252.
+- Reporting period: 16 September to 9 December 1949.
+- Relevant event: Commission resumed meetings in New York on 19 October 1949.
+- Main subjects: Palestinian refugees, Jerusalem and outstanding political questions.
+- Claims supported: The report documents continued diplomatic meetings with Arab State delegations and Israel.
+- Limitations: Meetings do not establish that a final settlement was reached.
+- Verification status: Checked against the official UN report.
+- Official URL: https://www.un.org/unispal/document/auto-insert-183002/
