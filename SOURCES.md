@@ -154,3 +154,15 @@ Source Record: UN Conciliation Commission for Palestine – Fifth Progress Repor
 - Limitations: Meetings do not establish that a final settlement was reached.
 - Verification status: Checked against the official UN report.
 - Official URL: https://www.un.org/unispal/document/auto-insert-183002/
+Source Record: UN Economic Survey Mission – First Interim Report (A/1106)
+
+- Organization: United Nations Economic Survey Mission for the Middle East.
+- Document symbol: A/1106.
+- Document date: 16 November 1949.
+- Mission chairman: Gordon R. Clapp.
+- Main subjects: Palestinian refugees, public works, employment and economic rehabilitation.
+- Main recommendations: A programme of useful public works for refugee employment and continuation of emergency relief during the coming winter.
+- Claims supported: The report documents the UN mission's proposed economic and employment measures for Palestinian refugees.
+- Limitations: Recommendations do not prove that the proposed measures were fully implemented or that refugees were repatriated.
+- Verification status: Checked against the UN report.
+- Official URL: https://www.un.org/unispal/sites/default/files/archive/3B693EFF5F4E4D4B852577D60051EF13.pdf
