@@ -1251,3 +1251,66 @@ Sabra-Shatila massacre Palestinian refugee history aur Lebanon ke modern history
 1982 ke events ne civilian protection, refugee camps ki security aur international accountability ke questions ko international attention mein la diya.
 
 Research Note: Massacre ke perpetrators ko accurately identify karna zaroori hai: camps mein killing Lebanese armed militiamen ne ki thi. Israeli forces ki Beirut mein military presence aur surrounding circumstances ko bhi historical context mein explain karein. UN resolutions ki language aur legal status ko precisely present karein.
+
+Chapter 18: First Intifada — Palestinian Uprising (1987–1993)
+
+1. First Intifada ki Shuruaat
+
+9 December 1987 ko Gaza Strip ke Jabalia Refugee Camp se Palestinian uprising shuru hui. Is uprising ko First Intifada kaha jaata hai.
+
+Yeh uprising Israeli occupation ke khilaf Palestinian population ka ek widespread movement ban gayi. Ismein students, workers, women aur local communities ne hissa liya.
+
+2. Uprising ke Reasons
+
+First Intifada ke peeche kai political, social aur economic reasons the:
+
+- 1967 se chale aa rahe Israeli occupation ka virodh.
+- Movement restrictions aur economic difficulties.
+- Land, settlements aur civil rights se jude disputes.
+- Palestinian self-determination ki demand.
+
+3. Civilian Participation
+
+First Intifada mein demonstrations, strikes, boycotts aur community-based organizing jaise non-violent methods important rahe.
+
+Palestinian women, students, workers aur local committees ne movement mein significant role play kiya.
+
+Is period mein Palestinian society ke andar grassroots political organization bhi badhi.
+
+4. Human Rights aur Civilian Protection
+
+Uprising ke dauran Palestinian civilians aur Israeli forces ke beech confrontations hue. Arrests, injuries, deaths aur deportations ki reports saamne aayi.
+
+United Nations ne civilian safety aur international humanitarian law ke compliance par concern express kiya.
+
+5. UN Security Council Resolution 605 (1987)
+
+22 December 1987 ko Security Council ne Resolution 605 adopt kiya.
+
+Is resolution mein:
+
+- Occupied Palestinian territories mein human rights violations par concern express kiya gaya.
+- Fourth Geneva Convention ke application ko reaffirm kiya gaya.
+- Palestinian civilians ki safety aur protection ke liye Secretary-General se recommendations maangi gayi.
+
+6. Resolution 607 aur 608 (1988)
+
+5 January 1988 ko Resolution 607 adopt hua, jisme Palestinian civilians ko occupied territories se deport na karne ki appeal ki gayi.
+
+14 January 1988 ko Resolution 608 adopt hua. Ismein deportation orders ko rescind karne aur pehle deport kiye gaye Palestinians ki safe return ki appeal ki gayi.
+
+7. First Intifada ka Ant
+
+First Intifada 1987 mein shuru hui aur 1993 ke beech tak iska main phase raha.
+
+Is uprising ne Palestinian question ko international attention mein aur prominent banaya. Iske baad diplomatic negotiations ke liye naye opportunities develop hue.
+
+1991 mein Madrid Peace Conference hui aur 1993 mein Israel aur PLO ne Oslo Declaration of Principles sign ki.
+
+Historical Significance
+
+First Intifada ne Palestinian political movement ko international attention dilayi aur self-determination, occupation aur civilian protection ke issues ko global diplomatic discussions ka central hissa banaya.
+
+Is movement ne 1990s ke peace process ke political background ko shape karne mein important role play kiya.
+
+Research Note: First Intifada ki starting date 9 December 1987 hai. Iska main phase 1993 ke beech tak raha. Resolution 605, 607 aur 608 ke original texts ko primary sources ke roop mein use karein.**
