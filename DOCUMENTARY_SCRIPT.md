@@ -869,3 +869,35 @@ Narrator:
 अब हमें समझना होगा कि UNRWA ने इस लंबे शरणार्थी संकट में क्या भूमिका निभाई और आज तक उसका काम क्यों जारी है।"
 
 END OF CHAPTER 9
+
+Chapter 10: UNRWA — Palestinian Refugees ke liye International Assistance (1949–1950)
+
+1948 ke conflict ke baad bahut se Palestinian log apne ghar aur rozgaar se vanchit ho gaye. Refugees ki badhti humanitarian needs ko dekhte hue United Nations General Assembly ne 8 December 1949 ko Resolution 302 (IV) pass kiya.
+
+Is resolution ke through United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) ki sthapna ki gayi. Iska initial purpose Palestine refugees ke liye direct relief aur works programmes chalana tha.
+
+UNRWA ne 1 May 1950 se apna kaam shuru kiya. Shuruaat mein agency lagbhag 750,000 Palestine refugees ki zarooraton ka jawab de rahi thi.
+
+UNRWA ke pramukh kaam
+
+UNRWA ne refugees ko kai tarah ki services dena shuru kiya:
+
+1. Education: Bachchon aur yuvaon ke liye education services.
+2. Healthcare: Basic medical care aur health services.
+3. Relief and Social Services: Zarooratmand refugees ko relief aur social support.
+4. Camp Improvement: Refugee camps ki infrastructure aur living conditions mein sudhaar.
+5. Emergency Assistance: Sankat aur conflict ke samay emergency support.
+
+UNCCP aur UNRWA mein antar
+
+UNCCP ka mandate political conciliation aur refugee issue ke possible solutions par kaam karna tha, jisme repatriation, resettlement aur compensation jaise mudde shamil the.
+
+Iske vipreet, UNRWA ka primary role refugees ko humanitarian assistance aur essential services dena tha. UNRWA ko political negotiations ka mandate nahi diya gaya tha.
+
+Historical Significance
+
+UNRWA ki sthapna ne Palestinian refugee crisis ko international humanitarian concern ke roop mein address karne ke liye ek institutional framework diya.
+
+Lekin humanitarian assistance milna refugee problem ka permanent political solution nahi tha. Refugees ke return, resettlement aur compensation jaise sawal alag se unresolved rahe.
+
+Research Note: Resolution 302 (IV) UNRWA ki establishment ka primary source hai. UNRWA ke official historical records ke mutabik agency ne 1 May 1950 se operations shuru kiye. Humanitarian assistance aur permanent political settlement ko alag-alag samajhna zaroori hai.
