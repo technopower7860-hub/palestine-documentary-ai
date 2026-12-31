@@ -998,3 +998,51 @@ Resolution 237 aur Resolution 242 ne displaced persons, occupied territories aur
 Lekin political settlement aur Palestinian refugee question ka permanent solution ab bhi unresolved raha.
 
 Research Note: Displacement figures ko estimates ke roop mein present karein. Resolution 237 aur Resolution 242 ke original texts ko documentary mein alag-alag cite karein. Resolution 242 ke general refugee wording ko Palestinian-specific wording ke roop mein present na karein.
+
+Chapter 13: Resolution 338 (1973) aur Middle East Peace Negotiations
+
+1. October 1973 ka Conflict
+
+October 1973 mein Egypt aur Syria ke saath Israel ka ek aur armed conflict hua. Is conflict ko Yom Kippur War ya October War ke naam se jaana jaata hai.
+
+Conflict ke dauran Middle East mein situation gambhir ho gayi. United Nations Security Council ne ceasefire aur diplomatic negotiations ke liye kadam uthaye.
+
+2. UN Security Council Resolution 338 (1973)
+
+22 October 1973 ko Security Council ne Resolution 338 adopt kiya. Yeh resolution 14 votes ke saath pass hua; China ne voting mein hissa nahi liya.
+
+Is resolution mein teen important provisions the:
+
+1. Sabhi parties se turant ceasefire aur military activities rokne ki appeal.
+2. Resolution 242 (1967) ko uske sabhi provisions ke saath implement karne ki maang.
+3. Ceasefire ke saath hi parties ke beech peace negotiations shuru karne ka decision.
+
+3. Resolution 339 aur 340
+
+23 October 1973 ko Resolution 339 adopt kiya gaya. Iska purpose ceasefire ko dobara confirm karna aur United Nations observers ko bhejne ki request karna tha.
+
+25 October 1973 ko Resolution 340 adopt hua. Ismein immediate aur complete ceasefire ki maang ki gayi aur Second United Nations Emergency Force (UNEF II) establish karne ka decision liya gaya.
+
+4. Geneva Peace Conference
+
+December 1973 mein Geneva mein Middle East Peace Conference convene hui.
+
+Yeh conference United Nations ke auspices mein United States aur Soviet Union ki joint chairmanship ke under hui.
+
+15 December 1973 ko Security Council ne Resolution 344 adopt kiya, jisme Geneva Peace Conference se just aur durable peace ki taraf progress ki hope express ki gayi.
+
+5. Palestinian Question par Iska Mahatva
+
+Resolution 338 ne Resolution 242 ke implementation aur regional peace negotiations ko ek baar phir international agenda par rakha.
+
+Lekin Palestinian refugee question, Palestinian political representation aur self-determination jaise issues ka complete solution is process se nahi nikla.
+
+Isliye 1973 ke diplomatic efforts ko ek important step maana ja sakta hai, lekin inhe Palestinian question ka final settlement nahi kaha ja sakta.
+
+Historical Significance
+
+1973 ke baad Middle East peace process mein ceasefire, negotiations aur international diplomacy ka role aur important ho gaya.
+
+Resolution 338, 339 aur 340 ne ceasefire aur peacekeeping efforts ko support kiya, jabki Geneva Conference ne diplomatic negotiations ke liye ek international platform provide kiya.
+
+Research Note: Resolution 338 ka original text, Resolution 340 ke through UNEF II ki establishment aur Resolution 344 ke through Geneva Conference ka support — in teeno ko alag historical developments ke roop mein document karein.
