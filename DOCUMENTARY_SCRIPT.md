@@ -316,3 +316,103 @@ Narrator:
 अब हमें देखना होगा कि 1949 के अंतिम महीनों में आयोग ने क्या कदम उठाए।"
 
 END OF CHAPTER 4
+
+CHAPTER 5: THE FIFTH PROGRESS REPORT (1949)
+
+Opening Scene
+
+Visuals:
+
+- United Nations Headquarters, New York.
+- 1949 के UN archival documents.
+- Lausanne और New York के ऐतिहासिक नक्शे।
+
+Narrator:
+
+"1949 के अंतिम महीनों में फिलिस्तीन का सवाल संयुक्त राष्ट्र के सामने अब भी मौजूद था।
+
+Lausanne में हुई बातचीत के बाद United Nations Conciliation Commission ने अपना काम न्यूयॉर्क में फिर से शुरू किया।
+
+इस दौर का विवरण Fifth Progress Report में दर्ज है।"
+
+Section 1: Meetings Resume in New York
+
+Date: 19 October 1949
+
+Narrator:
+
+"19 अक्टूबर 1949 को आयोग की बैठकें न्यूयॉर्क में दोबारा शुरू हुईं।
+
+आयोग ने अरब देशों के प्रतिनिधिमंडलों और इज़राइल के प्रतिनिधिमंडल के साथ कई बैठकें कीं।
+
+इन बैठकों में अलग-अलग राजनीतिक और कूटनीतिक मुद्दों पर विचार किया गया।"
+
+Section 2: The Question of Jerusalem
+
+Narrator:
+
+"इस रिपोर्ट में यरुशलम का मुद्दा भी महत्वपूर्ण स्थान रखता है।
+
+आयोग ने यरुशलम क्षेत्र के लिए एक स्थायी अंतरराष्ट्रीय व्यवस्था का मसौदा तैयार किया था।
+
+24 नवंबर 1949 को आयोग के अध्यक्ष ने संयुक्त राष्ट्र की Ad Hoc Political Committee के सामने इस योजना के सिद्धांतों की व्याख्या की।
+
+इस योजना में पवित्र स्थलों की सुरक्षा, उन तक पहुँच और यरुशलम की सामान्य स्थिति बहाल करने जैसे विषय शामिल थे।"
+
+Section 3: The Refugee Question
+
+Narrator:
+
+"शरणार्थियों का सवाल अब भी आयोग के काम का एक महत्वपूर्ण हिस्सा था।
+
+9 दिसंबर 1949 की बैठक में आयोग ने घोषणा की कि वह जनवरी 1950 में जिनेवा में अपना काम फिर शुरू करेगा।
+
+शरणार्थियों का प्रश्न अगली आधिकारिक चर्चाओं का पहला विषय बनाया जाना था।"
+
+Section 4: What Happened Next?
+
+Narrator:
+
+"1949 का वर्ष समाप्त हो रहा था।
+
+संयुक्त राष्ट्र की कूटनीतिक कोशिशें जारी थीं, लेकिन शरणार्थियों की वापसी और संपत्ति मुआवज़े के सवाल का अंतिम समाधान सामने नहीं आया था।
+
+आयोग अब जनवरी 1950 में जिनेवा में आगे की बातचीत की तैयारी कर रहा था।"
+
+Historical Evidence
+
+Primary Document: UN Conciliation Commission for Palestine — Fifth Progress Report
+
+Document Symbol: A/1252
+
+Report Date: 14 December 1949
+
+Reporting Period: 16 September to 9 December 1949
+
+Important Dates:
+
+- 19 October 1949: Meetings resumed in New York.
+- 24 November 1949: Commission addressed the Ad Hoc Political Committee.
+- 9 December 1949: New York meetings concluded.
+
+Official Sources:
+
+https://digitallibrary.un.org/record/1312305?ln=en
+
+https://www.un.org/unispal/document/auto-insert-183002/
+
+Research Note
+
+This report documents the Commission's diplomatic activities and plans. It does not establish that the refugee question or the question of Jerusalem had received a final settlement.
+
+Closing Scene
+
+Narrator:
+
+"1949 की कहानी यहीं समाप्त नहीं होती।
+
+जनवरी 1950 में आयोग जिनेवा लौटने वाला था।
+
+अब अगला सवाल था — क्या नई बातचीत फिलिस्तीनी शरणार्थियों के भविष्य के लिए कोई ठोस रास्ता निकाल पाएगी?"
+
+END OF CHAPTER 5
