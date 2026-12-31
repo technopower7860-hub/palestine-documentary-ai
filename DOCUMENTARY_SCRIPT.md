@@ -113,3 +113,97 @@ Narrator:
 इसका जवाब हमें 1949 के Lausanne Conference और UN की प्रगति रिपोर्टों में मिलेगा।"
 
 END OF CHAPTER 2
+
+CHAPTER 3: THE LAUSANNE CONFERENCE (1949)
+
+Opening Scene
+
+Visuals:
+
+- Switzerland के Lausanne शहर की archival photographs।
+- 1949 के United Nations documents।
+- Palestine का 1947 Partition Plan map।
+
+Narrator:
+
+"1948 में Resolution 194 पारित होने के बाद संयुक्त राष्ट्र के सामने एक बड़ी चुनौती थी।
+
+इस प्रस्ताव में शरणार्थियों की वापसी और मुआवज़े का मुद्दा उठाया गया था।
+
+इसी दिशा में जनवरी 1949 में United Nations Conciliation Commission for Palestine की स्थापना हुई।
+
+आयोग का उद्देश्य संबंधित पक्षों के बीच बातचीत और समझौते को आगे बढ़ाना था।"
+
+Section 1: The Lausanne Conference
+
+Visual: Lausanne, Switzerland — Historical map.
+
+Narrator:
+
+"अप्रैल 1949 में आयोग ने Lausanne Conference आयोजित की।
+
+27 अप्रैल 1949 को इसकी पहली बैठक हुई।
+
+मिस्र, जॉर्डन, लेबनान, सीरिया और इज़राइल ने आयोग के प्रस्ताव पर Lausanne में प्रतिनिधिमंडल भेजने की स्वीकृति दी।
+
+इन बैठकों में शरणार्थियों, यरुशलम और क्षेत्रीय विवादों जैसे महत्वपूर्ण मुद्दों पर चर्चा हुई।"
+
+Section 2: The Lausanne Protocol — 12 May 1949
+
+Visual: Original Lausanne Protocol and the 1947 UN Partition Plan map.
+
+Narrator:
+
+"12 मई 1949 को एक महत्वपूर्ण कूटनीतिक कदम उठाया गया।
+
+संयुक्त राष्ट्र Conciliation Commission ने अरब देशों के प्रतिनिधिमंडलों और इज़राइल के प्रतिनिधिमंडल के साथ अलग-अलग Protocol पर हस्ताक्षर किए।
+
+इन Protocols में 1947 के UN Partition Plan के नक्शे को बातचीत के आधार के रूप में स्वीकार किया गया।
+
+इसका उद्देश्य शरणार्थियों, संपत्ति के अधिकारों, क्षेत्रीय समायोजन और अन्य लंबित मुद्दों पर चर्चा आगे बढ़ाना था।"
+
+Section 3: What Did the Protocol Actually Mean?
+
+Narrator:
+
+"यहाँ एक महत्वपूर्ण ऐतिहासिक अंतर समझना जरूरी है।
+
+12 मई का Protocol कोई अंतिम शांति समझौता नहीं था।
+
+इसने बातचीत के लिए एक आधार निर्धारित किया था।
+
+इससे यह साबित नहीं होता कि शरणार्थियों की वापसी या संपत्ति मुआवज़े का प्रश्न हल हो गया था।"
+
+Section 4: Historical Evidence
+
+Primary Document: UN Conciliation Commission for Palestine — Third Progress Report.
+
+Document Number: A/927
+
+Date: 21 June 1949
+
+Relevant Events:
+
+- First Lausanne meeting: 27 April 1949.
+- Lausanne Protocol: 12 May 1949.
+- Reporting period: 9 April to 8 June 1949.
+
+Official Sources:
+
+https://digitallibrary.un.org/record/1327837?ln=en
+
+https://www.un.org/unispal/en/document/auto-insert-199351
+
+Closing Scene
+
+Narrator:
+
+"Lausanne Conference ने बातचीत के लिए एक औपचारिक आधार तैयार किया था।
+
+लेकिन क्या इन बातचीतों से शरणार्थियों के भविष्य का समाधान निकल पाया?
+
+क्या संपत्ति और वापसी से जुड़े सवाल हल हुए?
+
+इन सवालों का जवाब जानने के लिए हमें 1949 की आगे की UN Progress Reports की जाँच करनी होगी।"
+
+END OF CHAPTER 3
