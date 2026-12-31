@@ -1189,3 +1189,65 @@ Historical Significance
 Isne Palestinian people's rights, political representation aur just solution ke issue par international discussion ko ek regular platform diya.
 
 Research Note: Resolution 32/40 A aur 32/40 B ke roles alag hain. Part A Special Unit on Palestinian Rights se related hai, jabki Part B 29 November ke annual observance se related hai. Pehla annual observance 1978 mein hua.
+
+Chapter 17: Lebanon War aur Sabra-Shatila Massacre (1982)
+
+1. Lebanon mein 1982 ka Conflict
+
+June 1982 mein Israel ne Lebanon par military invasion shuru kiya. Is conflict ka ek major objective Lebanon mein Palestine Liberation Organization (PLO) ki military presence ko khatam karna tha.
+
+Israeli forces southern Lebanon se aage badhte hue Beirut tak pahunch gayi aur shehar ko gher liya.
+
+2. United Nations ka Response
+
+United Nations Security Council ne June 1982 mein Resolution 508 aur Resolution 509 adopt kiye.
+
+In resolutions mein:
+
+- Sabhi parties se military activities rokne ki appeal ki gayi.
+- Israel se Lebanon se apni military forces withdraw karne ki demand ki gayi.
+- Lebanon ki sovereignty aur territorial integrity ka respect karne par zor diya gaya.
+
+3. PLO Forces ka Beirut se Evacuation
+
+August 1982 mein international diplomatic efforts ke baad Beirut se PLO forces ki evacuation ka agreement hua.
+
+Multinational Force ki supervision mein Palestinian armed forces ko Beirut se neighbouring countries mein transfer kiya gaya.
+
+Evacuation ke baad bhi refugee camps mein reh rahe Palestinian civilians ki safety ek serious concern bani rahi.
+
+4. Sabra aur Shatila Massacre
+
+September 1982 mein Beirut ke Sabra aur Shatila Palestinian refugee camps mein Lebanese armed militiamen ne civilians ka massacre kiya.
+
+Is ghatna mein men, women aur children samet bahut se Palestinian civilians maare gaye.
+
+Yeh massacre 16 se 18 September 1982 ke dauran hua.
+
+Is tragedy ne international community ko gehra jhatka diya aur refugee camps mein civilians ki protection par serious questions khade kiye.
+
+5. UN Security Council Resolution 521 (1982)
+
+19 September 1982 ko Security Council ne Resolution 521 adopt kiya.
+
+Is resolution mein:
+
+- Palestinian civilians ke massacre ki condemnation ki gayi.
+- Civilian population ke rights aur safety par zor diya gaya.
+- Beirut aur aas-paas UN observers ki sankhya badhane ki authorization di gayi.
+
+6. General Assembly Resolution 37/123 (1982)
+
+16 December 1982 ko General Assembly ne Resolution 37/123 A adopt kiya.
+
+Is resolution mein Sabra aur Shatila camps mein Palestinian civilians ke massacre ki condemnation ki gayi aur ise genocide ka act declare kiya gaya.
+
+Yeh General Assembly ka resolution tha; ise kisi international criminal court ke final judicial judgment ke roop mein present nahi karna chahiye.
+
+Historical Significance
+
+Sabra-Shatila massacre Palestinian refugee history aur Lebanon ke modern history ka ek tragic chapter hai.
+
+1982 ke events ne civilian protection, refugee camps ki security aur international accountability ke questions ko international attention mein la diya.
+
+Research Note: Massacre ke perpetrators ko accurately identify karna zaroori hai: camps mein killing Lebanese armed militiamen ne ki thi. Israeli forces ki Beirut mein military presence aur surrounding circumstances ko bhi historical context mein explain karein. UN resolutions ki language aur legal status ko precisely present karein.
