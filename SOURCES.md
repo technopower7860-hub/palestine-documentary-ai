@@ -62,3 +62,17 @@ Source Record: UN General Assembly Resolution 194 (III)
 - Claim(s) supported: Paragraph 11 addresses the return of Palestinian refugees wishing to return to their homes and live at peace with their neighbours, compensation for property of those choosing not to return, and compensation for loss of or damage to property. It also instructs the Conciliation Commission to facilitate repatriation, resettlement, rehabilitation and payment of compensation.
 - Limitations / caveats: The source establishes the text of the resolution, not the extent of its subsequent implementation or the resolution of individual refugee claims.
 - Date accessed: 31 December 2026
+
+Source Record: UN Mediator Progress Report (A/648)
+
+- Organization / author: United Nations Mediator on Palestine
+- Document title: Progress Report of the United Nations Mediator on Palestine (A/648)
+- Publication date: 1948
+- Relevant section: Part One, Section V — Refugees
+- Relevant printed pages: 13–14
+- URL: https://digitallibrary.un.org/record/703168?ln=en
+- Reporting period and geographic scope: Palestine, 1948; contemporary UN mediation report.
+- Claim(s) supported: The report documents the refugee question, displacement, proposals concerning return to homes, property issues and rehabilitation.
+- Evidence limitations: This is a contemporary historical UN report. Its statements reflect the mediator's reporting and assessment at the time. Individual figures and historical claims require corroboration from additional independent sources.
+- Verification status: Partially verified
+- Date accessed: 31 December 2026
