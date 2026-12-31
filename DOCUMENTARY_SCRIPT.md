@@ -1701,3 +1701,84 @@ Resolution 1397 represented an important diplomatic milestone in 2002. It reaffi
 Yet, despite international efforts, a lasting political settlement remained difficult to achieve.
 
 Key Document: United Nations Security Council Resolution 1397 (2002), adopted on 12 March 2002.
+
+Chapter 25: Arab Peace Initiative (2002) and the Quartet Road Map (2003)
+
+1. The Arab Peace Initiative — 2002
+
+On 27–28 March 2002, the League of Arab States held its summit in Beirut, Lebanon.
+
+During this summit, Arab leaders adopted the Arab Peace Initiative, based on a proposal presented by Saudi Crown Prince Abdullah.
+
+The initiative proposed a comprehensive peace arrangement between Israel and the Arab states.
+
+2. Main Proposals of the Initiative
+
+The Arab Peace Initiative called for:
+
+- Full Israeli withdrawal from the Arab territories occupied since 1967, including the occupied Syrian Golan and the remaining occupied Lebanese territories.
+- A just and agreed solution to the Palestinian refugee question in accordance with UN General Assembly Resolution 194 (III).
+- The establishment of an independent and sovereign Palestinian state in the West Bank and Gaza Strip, with East Jerusalem as its capital.
+
+In return, Arab states offered to consider the Arab-Israeli conflict ended, establish a peace agreement with Israel and develop normal relations with it.
+
+3. The International Quartet
+
+The diplomatic Quartet consisted of four international partners:
+
+- United Nations
+- United States
+- European Union
+- Russian Federation
+
+The Quartet worked with the parties and regional actors to develop a framework for negotiations and a permanent two-state solution.
+
+4. The Road Map — 2003
+
+On 30 April 2003, the Quartet presented its Road Map to the Government of Israel and the Palestinian Authority.
+
+The plan was formally transmitted to the Security Council in May 2003 as document S/2003/529.
+
+It proposed three phases:
+
+Phase I — Ending Violence and Building Institutions
+
+The first phase focused on ending violence, improving humanitarian conditions, restoring security cooperation and strengthening Palestinian institutions.
+
+Phase II — Transition
+
+The second phase proposed a transitional period, including the possibility of a Palestinian state with provisional borders.
+
+Phase III — Permanent Settlement
+
+The final phase aimed at negotiations on permanent-status issues and a comprehensive settlement of the conflict.
+
+The original plan set out a target of reaching a final settlement by 2005.
+
+5. Security Council Resolution 1515 (2003)
+
+On 19 November 2003, the UN Security Council unanimously adopted Resolution 1515.
+
+The resolution endorsed the Quartet Road Map and called on both parties to fulfil their obligations under the plan.
+
+It reaffirmed the vision of two states, Israel and Palestine, living side by side in peace and security.
+
+6. Historical Significance
+
+The Arab Peace Initiative and the Quartet Road Map were important diplomatic efforts.
+
+The Arab Peace Initiative presented a regional framework for peace, while the Road Map offered a phased process for negotiations and institution-building.
+
+However, the proposed timetable was not achieved, and major disagreements continued over borders, Jerusalem, refugees, settlements and security.
+
+7. Conclusion
+
+Between 2002 and 2003, international and regional diplomatic efforts attempted to revive the peace process.
+
+Although these initiatives did not produce a final agreement, they became significant parts of the diplomatic history of the Israeli-Palestinian conflict.
+
+Key Documents:
+
+- Arab Peace Initiative, Beirut Summit, 28 March 2002.
+- Quartet Road Map, UN document S/2003/529.
+- UN Security Council Resolution 1515 (2003), adopted on 19 November 2003.
