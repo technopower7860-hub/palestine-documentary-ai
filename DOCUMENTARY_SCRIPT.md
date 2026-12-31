@@ -2675,3 +2675,99 @@ Key Documents:
 - UN Human Rights Council Resolution S-28/1 (18 May 2018).
 - UN Report A/HRC/40/74 (6 March 2019).
 - Detailed Findings Report A/HRC/40/CRP.2 (18 March 2019).
+
+Chapter 36: Palestine and the International Criminal Court (ICC) — Developments (2015–2021)
+
+1. Background
+
+The International Criminal Court (ICC) is an independent permanent court established under the Rome Statute.
+
+It investigates and prosecutes individuals accused of genocide, crimes against humanity, war crimes and the crime of aggression, subject to its jurisdiction.
+
+Palestine's participation in the ICC became an important development in the international legal process concerning the Israeli-Palestinian conflict.
+
+2. Palestine Accepts ICC Jurisdiction — January 2015
+
+On 1 January 2015, the State of Palestine lodged a declaration accepting the ICC's jurisdiction over alleged crimes committed in the occupied Palestinian territory, including East Jerusalem, since 13 June 2014.
+
+On 2 January 2015, Palestine deposited its instrument of accession to the Rome Statute with the United Nations Secretary-General.
+
+The Rome Statute entered into force for Palestine on 1 April 2015.
+
+3. Preliminary Examination — 2015
+
+On 16 January 2015, the ICC Prosecutor announced the opening of a preliminary examination into the Situation in the State of Palestine.
+
+A preliminary examination is an assessment conducted by the Prosecutor to determine whether the legal requirements for a formal investigation are satisfied.
+
+It considers matters such as:
+
+- Jurisdiction.
+- Admissibility.
+- Gravity of alleged crimes.
+- The interests of justice.
+
+At this stage, the Court had not made findings of criminal guilt against any individual.
+
+4. Palestine Refers the Situation — 2018
+
+On 22 May 2018, Palestine referred the situation to the ICC Prosecutor.
+
+The referral covered alleged crimes within the Court's jurisdiction committed since 13 June 2014, without specifying an end date.
+
+This referral allowed the Prosecutor to proceed with the legal assessment, but it did not automatically open a formal investigation.
+
+5. Prosecutor's Decision — December 2019
+
+On 20 December 2019, ICC Prosecutor Fatou Bensouda announced that the preliminary examination had concluded.
+
+The Prosecutor stated that the statutory criteria for opening an investigation had been met.
+
+However, a judicial decision concerning the Court's territorial jurisdiction was requested before the investigation proceeded.
+
+6. ICC Jurisdiction Decision — 5 February 2021
+
+On 5 February 2021, Pre-Trial Chamber I of the ICC issued its decision.
+
+By majority, the Chamber determined that the Court's territorial jurisdiction in the Situation in Palestine extended to:
+
+- Gaza.
+- The West Bank.
+- East Jerusalem.
+
+This decision concerned the Court's jurisdiction under the Rome Statute. It did not determine the guilt or innocence of any person.
+
+7. Formal Investigation — 3 March 2021
+
+On 3 March 2021, the ICC Prosecutor announced the opening of a formal investigation into the Situation in the State of Palestine.
+
+The investigation concerned alleged crimes within the Court's jurisdiction committed since 13 June 2014.
+
+The investigation was intended to examine evidence and determine whether individual criminal responsibility could be established under the Rome Statute.
+
+8. Legal Importance
+
+The ICC process represented an important development in international accountability efforts.
+
+It highlighted several principles:
+
+- Individual responsibility under international criminal law.
+- Independent judicial investigation.
+- Protection of civilians.
+- Accountability for alleged international crimes.
+- The importance of evidence and due process.
+
+An investigation or allegation does not itself establish that a crime has been committed by a particular individual.
+
+9. Conclusion
+
+Between 2015 and 2021, Palestine's participation in the ICC developed from accession to the Rome Statute into a formal investigation.
+
+The process became an important part of international legal efforts concerning alleged crimes in the occupied Palestinian territory.
+
+Key Documents:
+
+- Rome Statute accession by Palestine (2 January 2015).
+- ICC Prosecutor's Preliminary Examination Announcement (16 January 2015).
+- ICC Pre-Trial Chamber I Decision (5 February 2021).
+- ICC Prosecutor's Investigation Announcement (3 March 2021).
