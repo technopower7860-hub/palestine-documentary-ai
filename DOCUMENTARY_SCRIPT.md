@@ -613,3 +613,113 @@ Narrator:
 अब हमें समझना होगा कि संयुक्त राष्ट्र ने आने वाले वर्षों में शरणार्थियों की संपत्ति और मुआवज़े के मुद्दे पर क्या काम किया।"
 
 END OF CHAPTER 7
+
+CHAPTER 8: PALESTINIAN REFUGEE PROPERTY AND COMPENSATION (1951–1952)
+
+Opening Scene
+
+Visuals:
+
+- पुराने Palestine Land Registers.
+- ऐतिहासिक जमीन के नक्शे।
+- United Nations के संपत्ति मूल्यांकन संबंधी दस्तावेज़।
+
+Narrator:
+
+"1950 में Resolution 394 (V) पारित होने के बाद संयुक्त राष्ट्र ने फिलिस्तीनी शरणार्थियों की छोड़ी गई संपत्ति के मूल्यांकन की दिशा में काम शुरू किया।
+
+अब सवाल केवल शरणार्थियों की वापसी का नहीं था।
+
+एक और महत्वपूर्ण सवाल था — जिन लोगों ने अपनी जमीन, मकान और दूसरी संपत्ति छोड़ी थी, उनके अधिकारों और मुआवज़े का आकलन कैसे किया जाए?"
+
+Section 1: The 1951 Property Assessment
+
+Visual: UN Conciliation Commission documents.
+
+Narrator:
+
+"1951 में UN Conciliation Commission के Refugee Office ने अरब शरणार्थियों की छोड़ी गई अचल संपत्ति का प्रारंभिक सामूहिक मूल्यांकन तैयार किया।
+
+इस मूल्यांकन में ग्रामीण और शहरी जमीन को शामिल किया गया।
+
+आयोग ने अचल संपत्ति का अनुमानित कुल मूल्य 100 मिलियन फिलिस्तीनी पाउंड बताया।
+
+यह एक सामूहिक अनुमान था, व्यक्तिगत शरणार्थियों को वास्तव में भुगतान की गई राशि नहीं।"
+
+Section 2: The Property Records
+
+Visuals:
+
+- British Mandate Palestine Land Registers.
+- पुराने भूमि रिकॉर्ड।
+- संपत्ति से संबंधित दस्तावेज़।
+
+Narrator:
+
+"संयुक्त राष्ट्र के सामने एक बड़ी तकनीकी चुनौती थी।
+
+प्रत्येक संपत्ति का स्थान, क्षेत्रफल, स्वामित्व और मालिकों के हिस्से की जानकारी जुटाना आवश्यक था।
+
+इसके लिए पूर्व ब्रिटिश Mandate प्रशासन के भूमि रिकॉर्ड और अन्य ऐतिहासिक दस्तावेज़ों का उपयोग किया गया।
+
+इन रिकॉर्डों की मदद से व्यक्तिगत संपत्ति के दावों की जाँच के लिए आधार तैयार किया जा रहा था।"
+
+Section 3: Individual Identification and Valuation
+
+Narrator:
+
+"1952 के अंत में आयोग ने व्यक्तिगत अरब संपत्ति की पहचान और मूल्यांकन के लिए एक विशेष तकनीकी कार्यालय स्थापित किया।
+
+इस काम में भूमि रजिस्टरों की माइक्रोफिल्म प्रतियों का उपयोग किया गया।
+
+प्रत्येक संपत्ति के लिए स्थान, क्षेत्रफल, विवरण, मालिकों के नाम और उनके हिस्सों की जानकारी दर्ज करने की प्रक्रिया शुरू हुई।
+
+इसका उद्देश्य भविष्य में व्यक्तिगत मुआवज़े के दावों की जाँच के लिए विश्वसनीय रिकॉर्ड तैयार करना था।"
+
+Section 4: Why This Work Was Important
+
+Narrator:
+
+"इस परियोजना का महत्व इसलिए था क्योंकि संपत्ति के अधिकारों पर चर्चा करने के लिए केवल अनुमान पर्याप्त नहीं था।
+
+व्यक्तिगत संपत्ति के रिकॉर्ड और मूल्यांकन की आवश्यकता थी।
+
+संयुक्त राष्ट्र ने इस काम के माध्यम से ऐतिहासिक भूमि रिकॉर्ड को व्यवस्थित करने का प्रयास किया।
+
+लेकिन संपत्ति का मूल्यांकन कर लेना और उसके मालिकों को मुआवज़ा मिल जाना दो अलग-अलग बातें थीं।"
+
+Section 5: Historical Evidence
+
+Primary Documents:
+
+1. UN Conciliation Commission — Tenth Progress Report (1951).
+2. Identification and Valuation of Refugee Property.
+3. Individual Assessment of Abandoned Arab Immovable Property (1952).
+
+Official Sources:
+
+https://www.un.org/unispal/en/document/auto-insert-186738
+
+https://www.un.org/unispal/en/document/auto-insert-211333
+
+https://www.un.org/unispal/sites/default/files/archive/3E61557F8DE6781A052565910073E819.pdf
+
+Research Note
+
+The 1951 global property estimate and the individual property identification project initiated in late 1952 were separate stages of the UNCCP's work.
+
+The assessment records do not establish that individual compensation was fully paid.
+
+Closing Scene
+
+Narrator:
+
+"संयुक्त राष्ट्र ने संपत्ति के रिकॉर्ड तैयार किए और उनके मूल्यांकन की प्रक्रिया आगे बढ़ाई।
+
+लेकिन एक महत्वपूर्ण सवाल अब भी बाकी था।
+
+यदि संपत्ति की पहचान और उसका मूल्यांकन किया जा चुका था, तो शरणार्थियों को मुआवज़ा वास्तव में क्यों नहीं मिल पाया?
+
+इस सवाल को समझने के लिए हमें संयुक्त राष्ट्र की आगे की रिपोर्टों और कूटनीतिक प्रयासों का अध्ययन करना होगा।"
+
+END OF CHAPTER 8
