@@ -2829,3 +2829,76 @@ Key United Nations Documents:
 - OCHA Report: Gaza Strip — Escalation of Hostilities (10–21 May 2021).
 - Security Council Press Statement SC/14527, 22 May 2021.
 - Human Rights Council Resolution A/HRC/RES/S-30/1, 27 May 2021.
+
+Chapter 38: Palestine and the United Nations — Developments in 2022
+
+A Difficult Year for Palestinians
+
+The year 2022 brought continuing political and humanitarian challenges for Palestinians. Tensions increased across the occupied West Bank, including East Jerusalem, while settlement expansion, home demolitions and displacement remained major international concerns.
+
+The United Nations repeatedly called for the protection of civilians, respect for international law and renewed diplomatic efforts towards a peaceful settlement.
+
+Rising Tensions in the West Bank
+
+Throughout 2022, the United Nations reported increasing violence and frequent security operations across the West Bank.
+
+In December 2022, the UN Middle East Peace Process Coordinator informed the Security Council that 2022 had been the deadliest year for Palestinians in the West Bank since OCHA began systematically recording fatalities in 2005.
+
+The UN also raised concerns about attacks affecting Israeli civilians. It called on all parties to prevent further escalation, protect civilians and ensure accountability.
+
+The Palestinian Political Situation
+
+Efforts to restore political unity among Palestinian factions continued during 2022.
+
+On 13 October 2022, fourteen Palestinian factions, including Fatah and Hamas, signed the Algiers Declaration following dialogue hosted by Algeria.
+
+The declaration called for reconciliation, strengthening the Palestine Liberation Organization (PLO) and holding long-delayed presidential and legislative elections.
+
+However, major political divisions remained unresolved.
+
+The United Nations General Assembly in 2022
+
+On 30 November 2022, the General Assembly adopted Resolution 77/25, titled "Peaceful Settlement of the Question of Palestine".
+
+The resolution reaffirmed the importance of international law, relevant UN resolutions and a negotiated two-state solution.
+
+The Assembly also called for credible negotiations on final-status issues and an end to settlement activities, land confiscation and home demolitions.
+
+Extension of UNRWA's Mandate
+
+On 12 December 2022, the General Assembly adopted Resolution 77/123 concerning assistance to Palestine refugees.
+
+The resolution extended the mandate of the United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) until 30 June 2026.
+
+It was adopted by 157 votes in favour, one against and ten abstentions.
+
+This decision continued the international framework for UNRWA's education, healthcare and humanitarian assistance to Palestine refugees.
+
+The Historic Request to the International Court of Justice
+
+One of the most significant developments occurred on 30 December 2022.
+
+The UN General Assembly adopted Resolution 77/247 by 87 votes in favour, 26 against and 53 abstentions.
+
+Through this resolution, the Assembly requested an advisory opinion from the International Court of Justice (ICJ).
+
+The Court was asked to examine the legal consequences arising from Israel's policies and practices in the occupied Palestinian territory, including East Jerusalem. The questions included the Palestinian people's right to self-determination, prolonged occupation, settlements, annexation and related measures.
+
+The request also asked how these policies affected the legal status of the occupation and what legal consequences followed for other states and the United Nations.
+
+This was a request for legal advice from the Court, not a final judgment issued in December 2022.
+
+Conclusion
+
+The year 2022 highlighted the continuing difficulties surrounding the Palestine question. Political divisions, rising tensions, humanitarian concerns and the absence of meaningful peace negotiations remained major challenges.
+
+The General Assembly's request for an ICJ advisory opinion became an important development in the international legal discussion surrounding the occupation.
+
+As 2022 ended, the United Nations continued to emphasize international law, Palestinian self-determination, civilian protection and the need for a just and lasting peace.
+
+Key United Nations Documents:
+
+- General Assembly Resolution 77/25 — Peaceful Settlement of the Question of Palestine.
+- General Assembly Resolution 77/123 — Assistance to Palestine Refugees.
+- General Assembly Resolution 77/247 — Request for an ICJ Advisory Opinion.
+- Security Council report S/2022/945 — Developments concerning Resolution 2334.
