@@ -3199,3 +3199,103 @@ Key United Nations Documents:
 - General Assembly Resolution 79/81, 3 December 2024.
 - General Assembly Resolutions ES-10/25 and ES-10/26, 11 December 2024.
 - General Assembly Resolution ES-10/27, 12 June 2025.
+
+Chapter 42: Palestine and the United Nations — Developments in 2026
+
+Introduction
+
+The year 2026 continued to present major humanitarian, political and diplomatic challenges concerning Palestine.
+
+The United Nations remained involved in discussions about Gaza's recovery, the situation in the occupied West Bank, Palestinian institutions and the implementation of international law.
+
+Despite diplomatic initiatives and ceasefire arrangements, a lasting political settlement remained unresolved.
+
+Gaza After the 2025 Ceasefire
+
+A ceasefire agreement that came into effect in October 2025 created an opportunity to reduce large-scale hostilities and expand humanitarian assistance.
+
+However, the ceasefire did not end all violence or resolve the underlying political and security questions.
+
+During 2026, United Nations reports continued to describe serious humanitarian challenges, including shortages of essential supplies, damaged infrastructure and difficulties delivering assistance.
+
+The UN emphasized that civilian protection and sustained humanitarian access remained essential.
+
+Humanitarian Situation and UNRWA
+
+The United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) continued providing healthcare and other essential services to Palestine refugees.
+
+Its October 2026 situation report described continuing difficulties affecting displaced families, healthcare facilities and humanitarian operations.
+
+UN agencies stressed the importance of maintaining humanitarian services and protecting facilities and personnel working to support civilians.
+
+Developments in the West Bank
+
+The situation in the occupied West Bank, including East Jerusalem, remained a major concern in 2026.
+
+A United Nations report published in September 2026 highlighted continuing settlement expansion, settler violence, displacement and restrictions on movement.
+
+The report also raised concerns about the financial and institutional difficulties facing the Palestinian Authority.
+
+The United Nations continued to emphasize the importance of protecting civilians and preserving the possibility of a viable Palestinian state.
+
+Security Council Resolution 2803 (2025) and Gaza's Future
+
+An important framework for developments in 2026 was Security Council Resolution 2803, adopted on 17 November 2025.
+
+The resolution endorsed a comprehensive plan concerning Gaza's future and established arrangements involving a Board of Peace, transitional administration and an international stabilization force.
+
+In May 2026, a report submitted to the Security Council discussed implementation of the framework.
+
+The report highlighted the importance of humanitarian recovery, governance arrangements and reconstruction.
+
+However, implementation continued to face significant political and security challenges.
+
+September 2026 United Nations Report
+
+On 24 September 2026, the Office of the United Nations Special Coordinator for the Middle East Peace Process published a report for the Ad Hoc Liaison Committee.
+
+The report described serious humanitarian, economic, social and political difficulties across the Occupied Palestinian Territory.
+
+It highlighted the need for:
+
+- Humanitarian recovery and reconstruction in Gaza.
+- Stability and protection for civilians in the West Bank.
+- Support for Palestinian institutions.
+- Improved humanitarian access.
+- Progress towards a negotiated political settlement.
+
+General Assembly Resolution 81/16
+
+On 1 December 2026, the United Nations General Assembly adopted Resolution 81/16, titled "Peaceful Settlement of the Question of Palestine".
+
+The resolution reaffirmed the continuing responsibility of the United Nations concerning the question of Palestine until it is resolved in accordance with international law and relevant UN resolutions.
+
+It reiterated the importance of Palestinian self-determination, territorial integrity and a just, lasting and comprehensive settlement.
+
+The resolution also reaffirmed the principle that territory cannot be acquired through the use of force.
+
+The Continuing International Challenge
+
+By the end of 2026, the United Nations continued to face major challenges in supporting humanitarian recovery and a political settlement.
+
+The central issues remained Palestinian self-determination, the status of the occupied territory, civilian protection, reconstruction and the implementation of international law.
+
+The international community continued to discuss how diplomatic and legal commitments could be translated into practical improvements for people affected by the conflict.
+
+Conclusion
+
+The developments of 2026 demonstrated that the question of Palestine remained an important issue for the United Nations.
+
+Humanitarian assistance, reconstruction, political stability and international law continued to shape diplomatic discussions.
+
+The adoption of General Assembly Resolution 81/16 reaffirmed the UN's continuing responsibility to pursue a just and lasting settlement.
+
+A durable peace will require sustained diplomatic efforts, protection of civilians, respect for international law and a political solution that addresses the rights of both Palestinians and Israelis.
+
+Key United Nations Documents:
+
+- Security Council Resolution 2803 (2025).
+- UN Board of Peace implementation report S/2026/418, 15 May 2026.
+- UN Special Coordinator report, 24 September 2026.
+- UNRWA Situation Report No. 237, 22 October 2026.
+- General Assembly Resolution 81/16, 1 December 2026.
