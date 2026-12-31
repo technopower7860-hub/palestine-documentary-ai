@@ -1945,3 +1945,87 @@ Key Documents:
 - OCHA Gaza Disengagement Situation Report (12 September 2005).
 - Agreement on Movement and Access (15 November 2005).
 - ICJ Advisory Opinion (19 July 2024).
+
+Chapter 28: Palestinian Legislative Elections (2006) and Political Developments
+
+1. Background
+
+After the death of Palestinian leader Yasser Arafat in November 2004, Mahmoud Abbas was elected President of the Palestinian Authority in January 2005.
+
+Palestinian politics entered a new phase as preparations began for legislative elections.
+
+The two major political movements were Fatah and Hamas.
+
+2. Palestinian Legislative Elections — 25 January 2006
+
+On 25 January 2006, elections for the Palestinian Legislative Council were held in the West Bank, Gaza Strip and parts of East Jerusalem.
+
+Approximately 77 per cent of registered voters participated.
+
+International observers described the electoral process as free and fair.
+
+The official results were:
+
+- Hamas' Change and Reform list: 74 seats.
+- Fatah: 45 seats.
+- Smaller parties and independents: 13 seats.
+
+The Palestinian Legislative Council had 132 seats in total.
+
+3. Formation of a New Government
+
+Following the election, Hamas formed a new Palestinian Authority government.
+
+On 29 March 2006, Ismail Haniyeh became Prime Minister.
+
+President Mahmoud Abbas continued as President of the Palestinian Authority.
+
+The election result changed the political balance within Palestinian institutions and created new challenges for cooperation between political factions.
+
+4. International Reaction
+
+The Middle East Quartet — the United Nations, European Union, United States and Russia — welcomed the electoral process.
+
+However, on 30 January 2006, the Quartet stated that future assistance to a Palestinian government would depend on its commitment to three principles:
+
+- Non-violence.
+- Recognition of Israel's right to exist.
+- Acceptance of previous agreements and obligations, including the Road Map.
+
+Several international donors reviewed or suspended direct assistance to the new Palestinian Authority government.
+
+Israel also withheld Palestinian tax revenues that it collected on behalf of the Palestinian Authority.
+
+These developments contributed to a serious financial crisis.
+
+5. Political Challenges
+
+The election created new political tensions between Hamas and Fatah.
+
+Disagreements concerned government authority, security institutions, political strategy and relations with Israel and international partners.
+
+Efforts to establish a national unity government faced difficulties.
+
+The political division deepened during 2006 and eventually contributed to the events of 2007.
+
+6. Historical Significance
+
+The 2006 elections were an important moment in Palestinian political history.
+
+They demonstrated a major change in electoral support and created a new governing arrangement.
+
+However, disagreements among Palestinian political factions and tensions with international partners made governance and negotiations more difficult.
+
+7. Conclusion
+
+The Palestinian Legislative Council elections of 2006 reshaped Palestinian politics.
+
+Although the elections were widely recognized by international observers as free and fair, their aftermath brought serious political and economic challenges.
+
+The developments of 2006 became an important part of the background to the political division that emerged in 2007.
+
+Key Documents:
+
+- United Nations Report A/61/80–E/2006/72.
+- Middle East Quartet Statement, 26 January 2006.
+- United Nations Committee Report A/61/35.
