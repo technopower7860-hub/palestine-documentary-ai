@@ -112,13 +112,9 @@ Evidence Record: UN General Assembly Resolution 194 (III)
 
 - Source URL: https://digitallibrary.un.org/record/210025?ln=en
 
-- [Official PDF: https://dppa.un.org/sites/default/files/ga_res_1941948.pdf](https://digitallibrary.un.org/record/210025/files/A_RES_194%28III%29-EN.pdf?ln=en)
 
-- Evidence:
-  Paragraph 11 states that refugees wishing to return to their homes and live at peace with their neighbours should be permitted to do so at the earliest practicable date. It also provides for compensation for property of those choosing not to return and for loss of or damage to property.
-  
-  Paragraph 11 further instructs the Conciliation Commission to facilitate repatriation, resettlement, economic and social rehabilitation of refugees, and payment of compensation.
 
+- Official PDF: https://digitallibrary.un.org/record/210025?ln=en
 - Verification status: Partially verified — original UN resolution and Paragraph 11 checked; implementation history and legal interpretation require separate research.
 
 - Limitation: The resolution's text establishes what the General Assembly resolved; it does not by itself prove the subsequent implementation of its provisions.
