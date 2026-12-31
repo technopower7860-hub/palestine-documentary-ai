@@ -2771,3 +2771,61 @@ Key Documents:
 - ICC Prosecutor's Preliminary Examination Announcement (16 January 2015).
 - ICC Pre-Trial Chamber I Decision (5 February 2021).
 - ICC Prosecutor's Investigation Announcement (3 March 2021).
+
+Chapter 37: The 2021 Israel–Palestine Escalation and the United Nations Response
+
+Rising Tensions in Jerusalem
+
+In April and early May 2021, tensions increased in occupied East Jerusalem. Disputes surrounding the possible eviction of Palestinian families in Sheikh Jarrah and restrictions around the Old City contributed to growing unrest.
+
+Events around the Al-Aqsa Mosque compound further intensified tensions. The situation soon developed into a wider confrontation involving Israel and Palestinian armed groups in the Gaza Strip.
+
+The May 2021 Escalation
+
+On 10 May 2021, hostilities escalated between Israel and Palestinian armed groups in Gaza. Israeli forces carried out military operations in the Gaza Strip, while Palestinian armed groups launched rockets towards Israeli population centres.
+
+The United Nations expressed serious concern about the impact on civilians on both sides. Secretary-General António Guterres called for an immediate end to the violence and urged all parties to respect international humanitarian law.
+
+Humanitarian Impact in Gaza
+
+The escalation lasted until 21 May 2021 and severely affected civilians in Gaza.
+
+According to the United Nations Office for the Coordination of Humanitarian Affairs (OCHA), the hostilities damaged homes and essential infrastructure, disrupted electricity and water services, and forced many people to leave their homes.
+
+Humanitarian agencies called for safe access to food, medical supplies, fuel and other essential assistance. The United Nations also emphasized the need for reconstruction and recovery.
+
+The Ceasefire of 21 May 2021
+
+A ceasefire between Israel and Palestinian armed groups entered into effect on 21 May 2021.
+
+The United Nations welcomed the announcement and recognized the diplomatic efforts of Egypt, other regional countries and international partners.
+
+On 22 May, the UN Security Council issued a press statement welcoming the ceasefire and calling for full adherence to it. The Council also emphasized humanitarian assistance for civilians in Gaza and the importance of renewed efforts towards a two-state solution.
+
+The Human Rights Council's Commission of Inquiry
+
+On 27 May 2021, the United Nations Human Rights Council adopted Resolution A/HRC/RES/S-30/1.
+
+The resolution established an ongoing independent international Commission of Inquiry. Its mandate included investigating alleged violations of international humanitarian law and alleged abuses of international human rights law in the Occupied Palestinian Territory, including East Jerusalem, and in Israel, leading up to and since 13 April 2021.
+
+The Commission was also asked to examine underlying causes of recurring tensions and instability.
+
+The resolution was adopted by a recorded vote of 24 in favour, 9 against and 14 abstentions.
+
+The Continuing Challenge
+
+The events of May 2021 demonstrated how unresolved political issues, restrictions, insecurity and recurring tensions could lead to another major crisis.
+
+The United Nations called for civilian protection, humanitarian assistance, accountability under international law and renewed diplomatic efforts.
+
+However, the ceasefire did not resolve the deeper political and humanitarian questions surrounding the conflict.
+
+Conclusion
+
+The 2021 escalation became another significant chapter in the history of the Israel–Palestine conflict. The ceasefire ended that round of hostilities, while the United Nations continued to call for humanitarian recovery, investigations into alleged violations and a lasting political solution.
+
+Key United Nations Documents:
+
+- OCHA Report: Gaza Strip — Escalation of Hostilities (10–21 May 2021).
+- Security Council Press Statement SC/14527, 22 May 2021.
+- Human Rights Council Resolution A/HRC/RES/S-30/1, 27 May 2021.
