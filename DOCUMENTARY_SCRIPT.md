@@ -2421,3 +2421,85 @@ Key Documents:
 - UN Human Rights Council Resolution S-21/1 (23 July 2014).
 - UN Commission of Inquiry Report A/HRC/29/52 (22 June 2015).
 - Detailed Findings Report A/HRC/29/CRP.4 (22 June 2015).
+
+Chapter 33: UN Security Council Resolution 2334 (2016) — Israeli Settlements
+
+1. Background
+
+The issue of Israeli settlements in the Palestinian territories occupied since 1967 has remained one of the central questions in the Israeli-Palestinian conflict.
+
+The United Nations has repeatedly addressed settlement activities through General Assembly and Security Council resolutions.
+
+The issue is closely connected to questions of territory, international law and the possibility of establishing two states.
+
+2. Security Council Resolution 2334
+
+On 23 December 2016, the United Nations Security Council adopted Resolution 2334.
+
+The resolution addressed Israeli settlement activities in the Palestinian territory occupied since 1967, including East Jerusalem.
+
+It reaffirmed earlier UN resolutions and the international legal framework concerning the occupied territory.
+
+3. Voting Results
+
+The resolution was adopted with:
+
+- In favour: 14 countries.
+- Against: 0 countries.
+- Abstentions: 1 country.
+
+The United States abstained from voting.
+
+This meant that the resolution was adopted without opposition from any Security Council member.
+
+4. Main Provisions
+
+Resolution 2334:
+
+- Reaffirmed that Israeli settlements in the occupied Palestinian territory, including East Jerusalem, have no legal validity.
+- Described settlement activity as a flagrant violation under international law.
+- Called on Israel to immediately and completely cease all settlement activities.
+- Called upon all states to distinguish in their relevant dealings between the territory of Israel and the territories occupied since 1967.
+- Called on both sides to work towards credible negotiations on all final-status issues.
+
+5. The Two-State Solution
+
+The resolution reiterated the international vision of two democratic states, Israel and Palestine, living side by side in peace within secure and recognized borders.
+
+It warned that continuing settlement activities were seriously undermining the possibility of achieving this vision.
+
+6. International Response
+
+The resolution received significant international attention.
+
+Many countries welcomed its adoption as an important reaffirmation of international law and previous UN decisions.
+
+Israel rejected the resolution and criticised its adoption.
+
+The United States explained that it abstained because it considered settlement activity an obstacle to peace, while also expressing concerns about aspects of the resolution.
+
+7. Implementation and Continuing Concerns
+
+Resolution 2334 requested the Secretary-General to report to the Security Council every three months on its implementation.
+
+Subsequent UN reports continued to examine settlement activity, displacement, violence and developments affecting the two-state solution.
+
+The adoption of the resolution did not itself end settlement activity or resolve the wider conflict.
+
+8. Historical Significance
+
+Resolution 2334 became an important reference point in international discussions about settlements and the legal status of the occupied Palestinian territory.
+
+It reaffirmed the Security Council's position that settlement activities were a major obstacle to achieving a just, lasting and comprehensive peace.
+
+9. Conclusion
+
+The adoption of Resolution 2334 on 23 December 2016 marked a significant diplomatic and legal moment.
+
+It reinforced the international call for an end to settlement activities and renewed support for a negotiated two-state solution.
+
+Key Documents:
+
+- UN Security Council Resolution 2334 (2016).
+- UN Document S/RES/2334 (2016).
+- Security Council Meeting Record S/PV.7853.
