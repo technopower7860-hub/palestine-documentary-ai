@@ -51,3 +51,14 @@ Source Record: UN General Assembly Resolution 181 (II)
 - Claim(s) supported: The General Assembly recommended adoption and implementation of a Plan of Partition with Economic Union.
 - Limitations / caveats: This resolution records a recommendation. Its adoption alone does not prove that the plan was fully implemented.
 - Date accessed: 31 December 2026
+
+Source Record: UN General Assembly Resolution 194 (III)
+
+- Organization / author: United Nations General Assembly
+- Document title: Resolution 194 (III), Palestine -- Progress Report of the United Nations Mediator
+- Publication date: 11 December 1948
+- URL: https://digitallibrary.un.org/record/210025?ln=en
+- Reporting period and geographic scope: Historical UN resolution concerning Palestine, adopted at the 186th plenary meeting on 11 December 1948.
+- Claim(s) supported: Paragraph 11 addresses the return of Palestinian refugees wishing to return to their homes and live at peace with their neighbours, compensation for property of those choosing not to return, and compensation for loss of or damage to property. It also instructs the Conciliation Commission to facilitate repatriation, resettlement, rehabilitation and payment of compensation.
+- Limitations / caveats: The source establishes the text of the resolution, not the extent of its subsequent implementation or the resolution of individual refugee claims.
+- Date accessed: 31 December 2026
