@@ -2320,3 +2320,104 @@ Key Documents:
 - UN Document A/67/L.28.
 - UN Meeting Record A/67/PV.44.
 - UN Digital Library Record 738624.
+
+
+Chapter 32: Gaza Conflict (2014) and the UN Commission of Inquiry
+
+1. Background
+
+In 2014, tensions increased between Israel and Palestinian armed groups.
+
+The situation became more serious following the kidnapping and killing of three Israeli teenagers in June 2014 and the killing of a Palestinian teenager in East Jerusalem.
+
+Tensions and clashes increased across the region.
+
+2. Operation Protective Edge — July 2014
+
+On 7 July 2014, Israel began a military operation in the Gaza Strip known as Operation Protective Edge.
+
+The conflict involved Israeli military operations and rocket attacks by Palestinian armed groups towards Israel.
+
+On 17 July 2014, Israeli ground operations began in Gaza.
+
+The conflict continued through July and August.
+
+On 26 August 2014, an unconditional ceasefire came into effect.
+
+3. Humanitarian Consequences
+
+The conflict caused extensive destruction and serious humanitarian consequences, particularly in Gaza.
+
+United Nations reports documented:
+
+- Damage to homes and public infrastructure.
+- Disruption of healthcare and education.
+- Damage to water and sanitation services.
+- Displacement of civilians.
+- Difficulties accessing essential supplies.
+
+Civilians in Israel were also affected by rocket and mortar attacks.
+
+4. Human Rights Council Resolution S-21/1
+
+On 23 July 2014, the United Nations Human Rights Council adopted Resolution S-21/1.
+
+The resolution established an independent international Commission of Inquiry.
+
+Its mandate was to investigate alleged violations of international humanitarian law and international human rights law in the Occupied Palestinian Territory, particularly in Gaza, in connection with the military operations of 2014.
+
+5. The Commission of Inquiry
+
+The commission initially consisted of:
+
+- William Schabas — Chairperson initially.
+- Mary McGowan Davis.
+- Doudou Diène.
+
+Following William Schabas's resignation in February 2015, Mary McGowan Davis became the chairperson.
+
+The commission examined information relating to the conduct of Israeli forces and Palestinian armed groups.
+
+6. UN Report — June 2015
+
+On 22 June 2015, the commission submitted its report, officially published as document A/HRC/29/52.
+
+The report was presented to the Human Rights Council in its twenty-ninth session.
+
+Its findings identified substantial information pointing to serious violations of international humanitarian law and international human rights law by Israeli forces and Palestinian armed groups.
+
+The commission called for credible investigations and accountability.
+
+7. Main Issues Examined
+
+The investigation examined several important issues:
+
+- Protection of civilians.
+- Conduct of military operations.
+- Attacks affecting civilian areas.
+- Destruction of homes and infrastructure.
+- Treatment of detainees.
+- Accountability for alleged violations.
+- The humanitarian impact of the conflict.
+
+The commission emphasised that all parties must respect international humanitarian law.
+
+8. Historical Significance
+
+The 2014 Gaza conflict and the subsequent UN investigation became important parts of international discussions about civilian protection and accountability.
+
+The report also highlighted the importance of independent investigations into alleged violations by all parties.
+
+It was an investigative report, not a criminal court judgment or conviction.
+
+9. Conclusion
+
+The 2014 Gaza conflict demonstrated the serious humanitarian consequences of continued violence.
+
+The UN Commission of Inquiry brought international attention to the need for civilian protection, respect for international law and accountability.
+
+Key Documents:
+
+- UN Human Rights Council Resolution S-21/1 (23 July 2014).
+- UN Commission of Inquiry Report A/HRC/29/52 (22 June 2015).
+- Detailed Findings Report A/HRC/29/CRP.4 (22 June 2015).
