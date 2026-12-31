@@ -2578,3 +2578,100 @@ Key Documents:
 - UN General Assembly Resolution ES-10/19 (21 December 2017).
 - UN Security Council Meeting Record, 8 December 2017.
 - UN Document A/73/35.
+
+Chapter 35: The Great March of Return (2018–2019) and the UN Investigation
+
+1. Background
+
+The Great March of Return was a series of large-scale demonstrations that began in the Gaza Strip on 30 March 2018.
+
+The demonstrations raised several issues, including:
+
+- The right of Palestinian refugees to return.
+- The impact of restrictions on Gaza.
+- Palestinian self-determination.
+- Living conditions and humanitarian concerns.
+
+The demonstrations were organised by a committee representing different sections of Palestinian society.
+
+2. The Demonstrations — 2018
+
+The protests continued between 30 March and 31 December 2018.
+
+Demonstrations took place near the Gaza-Israel separation fence.
+
+Participants included families, students, civil society groups and other members of the community.
+
+The protests were described by organisers as a peaceful movement, although some demonstrations also involved acts of violence and damage to the separation fence.
+
+Israeli security forces responded to the demonstrations, and the conduct of both demonstrators and security forces became a subject of international investigation.
+
+3. United Nations Human Rights Council Resolution S-28/1
+
+On 18 May 2018, the UN Human Rights Council adopted Resolution S-28/1.
+
+The resolution established an independent international Commission of Inquiry.
+
+Its mandate was to investigate alleged violations of international human rights law and international humanitarian law connected with the large-scale civilian protests.
+
+The commission was also asked to identify those responsible and recommend accountability measures.
+
+4. The Commission of Inquiry
+
+The commission included:
+
+- Santiago Canton (Argentina), Chairperson.
+- Sara Hossain (Bangladesh).
+- Kaari Betty Murungi (Kenya).
+
+The commission examined events from 30 March to 31 December 2018.
+
+It collected witness accounts, documents, photographs, videos and other relevant evidence.
+
+5. The UN Report — March 2019
+
+On 28 February 2019, the commission presented its initial findings.
+
+Its full report was published on 6 March 2019 as UN document A/HRC/40/74.
+
+A detailed findings report, A/HRC/40/CRP.2, followed on 18 March 2019.
+
+The commission found reasonable grounds to believe that Israeli security forces had committed violations of international human rights and humanitarian law during the demonstrations.
+
+It stated that some violations may constitute war crimes or crimes against humanity and called for independent investigations.
+
+The commission also examined conduct by Palestinian authorities and the actions of demonstrators.
+
+6. Protection of Civilians
+
+The investigation highlighted the importance of protecting civilians during demonstrations.
+
+It emphasised that:
+
+- Human rights must be respected.
+- The use of force must comply with international legal standards.
+- Journalists and medical personnel must receive protection.
+- Alleged violations require credible and independent investigations.
+- Accountability is important for preventing future violations.
+
+7. International Significance
+
+The Great March of Return and the UN investigation attracted international attention to the humanitarian and political situation in Gaza.
+
+The report became an important reference in discussions about freedom of assembly, civilian protection, international humanitarian law and accountability.
+
+The commission's findings were investigative conclusions, not criminal court convictions.
+
+8. Conclusion
+
+The Great March of Return became a significant event in modern Palestinian history.
+
+The demonstrations highlighted demands concerning refugees, restrictions and self-determination.
+
+The United Nations investigation brought renewed attention to civilian protection and accountability under international law.
+
+Key Documents:
+
+- UN Human Rights Council Resolution S-28/1 (18 May 2018).
+- UN Report A/HRC/40/74 (6 March 2019).
+- Detailed Findings Report A/HRC/40/CRP.2 (18 March 2019).
