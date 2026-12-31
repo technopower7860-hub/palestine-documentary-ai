@@ -69,3 +69,34 @@ If your platform only accepts a Markdown instruction file, upload or paste `skil
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Documentary Files
+
+Main Chapters
+
+- "timeline.md" — Palestine ki tareekh ka chronological overview.
+- "chapter-01-historical-background.md" — Historical background.
+- "chapter-02-british-mandate.md" — British Mandate aur siyasi developments.
+- "chapter-03-nakba-and-1967-war.md" — Nakba aur 1967 war.
+- "chapter-04-occupation-and-intifadas.md" — Occupation aur Intifadas.
+- "chapter-04b-key-events-1967-2022.md" — Aham historical events.
+- "chapter-05-palestine-2023-2026.md" — Recent events aur humanitarian situation.
+- "documentary-script-hindi.md" — Hinglish + Urdu documentary narration.
+- "fact-check.md" — Facts, dates aur figures ki verification.
+- "sources.md" — Research sources aur references.
+
+Hamara Research Workflow
+
+1. Topic aur time period select karna.
+2. Reliable sources se research karna.
+3. Dates aur important claims verify karna.
+4. Documentary narration likhna.
+5. Visuals aur source references organize karna.
+6. Publication se pehle facts dobara check karna.
+
+Editorial Principles
+
+- Har important claim ke saath reliable source dena.
+- Allegations aur confirmed facts mein farq rakhna.
+- Insani huqooq aur civilian suffering ko sanjeedgi se cover karna.
+- AI-generated visuals ko original archival footage na batana.
+- Conflicting information ko clearly mention karna.
