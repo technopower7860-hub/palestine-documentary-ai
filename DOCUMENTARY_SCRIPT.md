@@ -2238,3 +2238,85 @@ Key Documents:
 - UN Security Council Resolution 1860 (2009).
 - UN Human Rights Council Resolution S-9/1 (2009).
 - UN Fact-Finding Mission Report A/HRC/12/48 (2009), commonly known as the Goldstone Report.
+
+Chapter 31: Palestine Becomes a UN Non-Member Observer State (2012)
+
+1. Background
+
+Before 2012, Palestine participated in the United Nations as an observer entity.
+
+Palestinian leaders had sought greater recognition of Palestine's status in the international community.
+
+On 23 September 2011, President Mahmoud Abbas submitted an application for Palestine to become a full member of the United Nations.
+
+However, the application did not receive the required recommendation from the UN Security Council.
+
+2. General Assembly Resolution 67/19
+
+On 29 November 2012, the United Nations General Assembly considered the question of Palestine's status.
+
+The Assembly adopted Resolution 67/19, titled "Status of Palestine in the United Nations."
+
+The resolution granted Palestine the status of a Non-Member Observer State.
+
+3. Voting Results
+
+The resolution was adopted with the following vote:
+
+- In favour: 138 countries.
+- Against: 9 countries.
+- Abstentions: 41 countries.
+
+The vote demonstrated substantial international support for upgrading Palestine's status at the United Nations.
+
+4. Main Provisions of Resolution 67/19
+
+The resolution:
+
+- Reaffirmed the Palestinian people's right to self-determination and independence.
+- Granted Palestine non-member observer State status at the United Nations.
+- Expressed hope that the Security Council would consider Palestine's application for full UN membership favourably.
+- Supported a peaceful settlement based on two states living side by side in peace and security.
+
+It also referred to the vision of an independent, sovereign, democratic, contiguous and viable State of Palestine.
+
+5. What Changed After the Resolution?
+
+The new status gave Palestine an enhanced position in the United Nations.
+
+It allowed Palestine to participate as a non-member observer State in the work of the UN, subject to the applicable rules.
+
+However, Palestine did not become a full member of the United Nations through this resolution.
+
+As a non-member observer State, Palestine does not have the same General Assembly voting rights as full UN Member States.
+
+6. International Significance
+
+The decision was an important diplomatic milestone.
+
+It strengthened Palestine's formal status within the United Nations system and increased its opportunities for participation in international forums.
+
+It also renewed international discussion about Palestinian statehood, self-determination and the two-state solution.
+
+7. Important Legal Clarification
+
+Resolution 67/19 changed Palestine's status within the United Nations.
+
+However, it did not independently settle all questions concerning sovereignty, borders, Jerusalem, refugees or the Israeli-Palestinian conflict.
+
+These issues remained subjects of international diplomacy and legal debate.
+
+8. Conclusion
+
+The adoption of Resolution 67/19 on 29 November 2012 marked a major moment in the diplomatic history of Palestine.
+
+With 138 votes in favour, the General Assembly granted Palestine non-member observer State status.
+
+The decision strengthened Palestine's position at the United Nations, while the question of full UN membership and a comprehensive political settlement remained unresolved.
+
+Key Documents:
+
+- UN General Assembly Resolution 67/19 (29 November 2012).
+- UN Document A/67/L.28.
+- UN Meeting Record A/67/PV.44.
+- UN Digital Library Record 738624.
