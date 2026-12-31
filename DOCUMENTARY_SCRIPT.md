@@ -3002,3 +3002,92 @@ Key United Nations Documents:
 - General Assembly Resolution ES-10/22, 12 December 2023.
 - Security Council Resolution 2720 (2023), 22 December 2023.
 - Secretary-General's letter invoking Article 99, 6 December 2023.
+
+Chapter 40: The International Court of Justice Advisory Opinion on Palestine (2024)
+
+Introduction
+
+On 19 July 2024, the International Court of Justice (ICJ), the principal judicial organ of the United Nations, delivered an important advisory opinion concerning Israel's policies and practices in the Occupied Palestinian Territory, including East Jerusalem.
+
+The opinion followed a request made by the United Nations General Assembly through Resolution 77/247, adopted on 30 December 2022.
+
+The Court examined questions concerning occupation, settlements, annexation, discrimination and the Palestinian people's right to self-determination.
+
+The Court's Main Findings
+
+The ICJ concluded that Israel's continued presence in the Occupied Palestinian Territory was unlawful under international law.
+
+The Court stated that Israel must bring its unlawful presence in the territory to an end as rapidly as possible.
+
+It also concluded that Israel must immediately cease all new settlement activities and repeal measures maintaining the unlawful situation.
+
+The Question of Settlements and Annexation
+
+The Court examined Israeli settlement policies and measures affecting the West Bank and East Jerusalem.
+
+It found that Israel's policies and practices, including settlement expansion and measures establishing permanent control, amounted to annexation of large parts of the Occupied Palestinian Territory.
+
+The Court also reaffirmed that an occupying power cannot acquire sovereignty over occupied territory through occupation.
+
+Palestinian Self-Determination
+
+An important part of the advisory opinion concerned the Palestinian people's right to self-determination.
+
+The Court concluded that Israel's policies and practices obstructed the exercise of this fundamental right.
+
+It emphasized that the Palestinian people must be able to determine their political status and pursue their economic, social and cultural development.
+
+Legal Consequences for Israel
+
+The Court stated that Israel had an obligation to:
+
+- End its unlawful presence in the Occupied Palestinian Territory as rapidly as possible.
+- Immediately cease all new settlement activities.
+- Repeal measures maintaining the unlawful situation.
+- Provide full reparation for damage caused by internationally wrongful acts.
+
+The Court explained that reparation could include restitution, compensation and satisfaction.
+
+Responsibilities of Other States
+
+The advisory opinion also addressed the responsibilities of other countries.
+
+The Court stated that all states must not recognize as legal the situation arising from Israel's unlawful presence in the Occupied Palestinian Territory.
+
+States must also avoid providing aid or assistance in maintaining that situation.
+
+The Court emphasized the importance of cooperation with the United Nations to help ensure the Palestinian people's right to self-determination.
+
+General Assembly Resolution ES-10/24
+
+On 18 September 2024, the United Nations General Assembly adopted Resolution ES-10/24 in response to the ICJ advisory opinion.
+
+The resolution demanded that Israel bring its unlawful presence in the Occupied Palestinian Territory to an end without delay and no later than 12 months after the resolution's adoption.
+
+It also called for compliance with the legal obligations identified by the Court.
+
+The resolution was adopted by 124 votes in favour, 14 against and 43 abstentions.
+
+Understanding the Legal Importance
+
+An advisory opinion is not the same as a judgment in a contentious case between two states.
+
+However, it is an authoritative statement of the Court's interpretation of international law.
+
+The July 2024 opinion did not itself enforce withdrawal or impose criminal punishment. It clarified legal obligations and consequences under international law.
+
+Conclusion
+
+The ICJ advisory opinion of 19 July 2024 became a major development in the international legal history of Palestine.
+
+It addressed the legality of Israel's continued presence in the Occupied Palestinian Territory, settlement policies, annexation and Palestinian self-determination.
+
+The opinion also clarified responsibilities for Israel, other states and the United Nations.
+
+It reinforced the importance of international law and the need for a just and lasting peace.
+
+Key United Nations Documents:
+
+- General Assembly Resolution 77/247, 30 December 2022.
+- ICJ Advisory Opinion, 19 July 2024.
+- General Assembly Resolution ES-10/24, 18 September 2024.
