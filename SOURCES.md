@@ -94,3 +94,15 @@ Source Record: UN Conciliation Commission for Palestine — First Progress Repor
 - Limitations / caveats: This report records the Commission's activities and does not establish that a final settlement was achieved.
 - Verification status: Partially verified
 - Date accessed: 31 December 2026
+- Source Record: UN Conciliation Commission for Palestine – Second Progress Report (A/838)
+
+- Organization / author: United Nations Conciliation Commission for Palestine.
+- Document title: Second Progress Report.
+- Document symbol: A/838.
+- Publication date: 5 April 1949.
+- Reporting period: Activities following the First Progress Report.
+- Relevant event: Preliminary exchanges of views with Arab Governments in Beirut, 21 March to 5 April 1949.
+- Claims supported: The Commission held separate meetings with Arab delegations to discuss outstanding issues, including the refugee question.
+- Limitations / caveats: Meetings and discussions do not establish that a final settlement was achieved.
+- Verification status: Verified against the official UN report.
+- Official URL: https://www.un.org/unispal/document/auto-insert-211334/
