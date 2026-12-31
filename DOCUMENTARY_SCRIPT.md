@@ -3367,4 +3367,112 @@ A lasting peace requires equal human dignity, freedom, security, accountability 
 
 The ultimate goal should not be revenge or collective punishment, but a future in which both peoples can live with dignity, freedom and security.
 
-End of Documentary.
+Human Cost of the Israel–Palestine Conflict: Civilians, Children, Women and Older People
+
+The human cost of the conflict has been extremely unequal in the reported death tolls.
+
+According to the UN Office for the Coordination of Humanitarian Affairs (OCHA), as of 16 December 2026, 74,906 Palestinian fatalities had been reported in the Gaza Strip since 7 October 2023. Of these, 74,237 had been fully identified in the demographic breakdown available at the time.
+
+The identified fatalities included:
+
+- 21,976 children
+- 11,301 women
+- 5,405 older people
+- 35,555 men
+
+These figures show that children, women and older people have suffered an enormous loss of life. The figures are attributed to Gaza's Ministry of Health and are reported by OCHA; they should not be mistaken for a final independently verified list of every death.
+
+The West Bank has also experienced serious loss of life. Between 7 October 2023 and 30 September 2026, 1,080 Palestinians, including at least 244 boys and girls and 22 women, were killed by Israeli forces, according to a UN report.
+
+Israeli civilians also suffered devastating losses. B'Tselem recorded 1,218 people killed in southern Israel or in captivity in connection with the Hamas-led attack of 7 October 2023 and its aftermath. Its figures included 280 women and 40 children. Some civilians were also killed by Israeli military fire during the fighting, so the circumstances of every death must be described accurately.
+
+Separately, OCHA's December 2026 snapshot reported more than 1,200 Israeli fatalities and 474 Israeli soldiers killed in Gaza operations. These are different categories and should not be added together without checking for overlap.
+
+Conclusion
+
+The available figures show that Palestinians have suffered a far higher reported death toll, particularly in Gaza. Children, women and older people have been among those killed. Israeli civilians and soldiers have also lost their lives, including children and women.
+
+Every civilian life has equal value. Children should not have to pay the price of war, and civilians must not be deliberately targeted, regardless of their nationality or identity.
+
+The figures also remind us that counting deaths is not enough. Each number represents a human being, a family and a life that cannot be replaced. A lasting solution requires civilian protection, humanitarian access, accountability under international law, and a just and peaceful future in which both Palestinians and Israelis can live with dignity and security.
+
+Sources: UN OCHA, Gaza Reported Impact Snapshot, 16 December 2026; UN report A/81/430; B'Tselem, Targeting of Israeli Civilians by Palestinians.
+Chapter 45: Palestinian Civilian Deaths, Children, Women, Older People and the Impact of Israeli Military Operations (2023–2026)
+
+1. The Human Cost in Gaza
+
+Since 7 October 2023, Palestinians in the Gaza Strip have experienced an enormous loss of life during Israeli military operations.
+
+According to the United Nations Office for the Coordination of Humanitarian Affairs (OCHA), 74,808 Palestinian fatalities had been reported in Gaza by 2 December 2026. Of these, 74,237 had been identified in the demographic breakdown available at that time.
+
+The identified fatalities included:
+
+- 21,976 children
+- 11,301 women
+- 5,405 older people
+- 35,555 men
+
+These figures demonstrate the extensive impact of the conflict on Palestinian families and communities. They are reported figures, not a final independently verified count of every death.
+
+The UN Human Rights Office, citing figures from Gaza's Ministry of Health, reported that more than 20,000 children had been killed by Israeli forces in Gaza since 7 October 2023.
+
+2. Airstrikes, Shelling and Military Operations
+
+Israeli military operations in Gaza have included airstrikes, shelling and ground operations. UN OCHA reported that these operations continued to cause Palestinian casualties even in December 2026.
+
+Residential areas and civilian infrastructure have suffered extensive damage. Children and other civilians have been among those killed and injured.
+
+The exact number of people killed specifically by missiles, as distinct from shelling, gunfire or other causes, is not available in one complete verified public dataset. Therefore, the overall death toll should not be presented as a missile-only death count.
+
+3. Women and Girls
+
+UN Women estimated in October 2026 that more than 38,000 women and girls had been killed in Gaza and another 11,700 had been severely injured since October 2023.
+
+The report described the impact of airstrikes and ground military operations, displacement, shortages of essential supplies and the breakdown of healthcare services.
+
+Women have also faced serious risks during pregnancy and childbirth because of damaged hospitals, limited medicines, interrupted medical appointments and shortages of qualified health workers.
+
+4. Unborn Babies and Pregnancy Loss
+
+The war has also affected pregnant women and their unborn children.
+
+UN Women reported nearly 4,000 miscarriages during the first six months of 2026. UNFPA later reported more than 6,500 miscarriages between January and September 2026.
+
+These figures represent reported pregnancy losses. They must not be described as a confirmed count of unborn babies directly killed by missiles or airstrikes. The reports do not establish that every miscarriage was directly caused by a particular military attack.
+
+The destruction of healthcare facilities, lack of medical supplies, displacement, malnutrition and difficult living conditions have placed pregnant women and newborns at serious risk.
+
+5. Palestinians Killed in the West Bank
+
+The impact has not been limited to Gaza.
+
+According to the UN Independent International Commission of Inquiry, between 7 October 2023 and 30 September 2026, 1,080 Palestinians were killed by Israeli forces in the West Bank, including East Jerusalem.
+
+The reported breakdown included:
+
+- 237 boys
+- 7 girls
+- 22 women
+- 784 men
+
+The Commission also documented cases involving unarmed Palestinians, including children, in which it concluded that Israeli soldiers intentionally killed the victims.
+
+6. Deaths After the October 2025 Ceasefire
+
+The ceasefire did not end all reported deaths.
+
+According to OCHA's report dated 31 December 2026, Gaza's Ministry of Health reported 1,849 Palestinians killed since the ceasefire agreement took effect on 10 October 2025. UNICEF reported that 387 children were among those killed during the period after the ceasefire announcement, as of 23 December 2026.
+
+OCHA also reported that Israeli airstrikes, shelling and shooting continued to cause casualties in Gaza during December 2026.
+
+7. Conclusion
+
+The available United Nations figures show that Palestinians have suffered a very high death toll during Israeli military operations, particularly in Gaza. Thousands of children, women and older people are included in the reported fatalities.
+
+The impact extends beyond those who were killed. Many families have lost relatives, homes and access to essential services. Pregnant women and newborns have faced serious risks because healthcare facilities and basic services have been severely disrupted.
+
+The figures concerning pregnancy loss must be treated separately from confirmed deaths caused directly by military attacks. Accurate reporting is essential because every victim deserves to be counted honestly.
+
+International humanitarian law requires all parties to distinguish civilians from combatants, protect civilians and take precautions to reduce civilian harm. Allegations of violations must be investigated, and responsibility must be determined through credible evidence and fair legal processes.
+
+A lasting solution requires protection for civilians, humanitarian access, accountability, respect for international law and a future in which Palestinians and Israelis can live with dignity and security.
