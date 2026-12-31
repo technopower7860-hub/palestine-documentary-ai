@@ -1366,3 +1366,74 @@ Iske baad Palestine ko kai countries ne recognize kiya aur Palestinian question 
 Lekin declaration aur international recognition ke bawajood sovereignty, territory, refugees aur final political settlement ke questions unresolved rahe.
 
 Research Note: Declaration of Independence 15 November 1988 ko Palestine National Council ne proclaim ki thi. Resolution 43/177 15 December 1988 ka UN General Assembly decision tha. Dono events ko ek hi event ke roop mein present na karein. 
+
+Chapter 20: Madrid Peace Conference (1991)
+
+1. Conference ka Background
+
+1987 mein shuru hui First Intifada abhi bhi jaari thi. Middle East mein political tension aur Israeli-Palestinian conflict ka peaceful solution dhoondhne ke liye international diplomatic efforts badh rahe the.
+
+Cold War ke end aur 1991 Gulf War ke baad regional politics mein bhi bade changes aaye.
+
+Isi background mein United States aur Soviet Union ne Middle East Peace Conference organize karne ki initiative li.
+
+2. Madrid Conference — 30 October 1991
+
+30 October 1991 ko Spain ki capital Madrid mein Middle East Peace Conference shuru hui.
+
+Is conference ko jointly sponsor kiya:
+
+- United States — President George H. W. Bush
+- Soviet Union — President Mikhail Gorbachev
+
+Conference mein Israel, Egypt, Syria, Lebanon aur Jordan ke representatives shamil hue. Palestinians ne Jordanian-Palestinian joint delegation ke part ke roop mein participate kiya.
+
+3. Negotiations ke Do Tracks
+
+Conference ka main objective direct negotiations ke zariye regional peace establish karna tha.
+
+Bilateral Track:
+
+Israel aur uske Arab neighbours ke beech alag-alag negotiations honi thi. Palestinian representatives ne Jordanian-Palestinian joint delegation ke saath negotiations mein hissa liya.
+
+Multilateral Track:
+
+Ismein region-wide issues par discussions honi thi, jaise:
+
+- Palestinian refugees
+- Water resources
+- Regional security
+- Environment
+- Economic development
+
+4. Resolution 242 aur 338 ka Role
+
+Madrid Peace Conference ka negotiating framework United Nations Security Council Resolutions 242 (1967) aur 338 (1973) par based tha.
+
+In resolutions ne territorial withdrawal, regional security aur negotiated peace ke principles ko framework diya.
+
+5. Palestinian Participation ki Limitations
+
+Madrid Conference mein Palestinian representatives ki participation ek important diplomatic development thi.
+
+Lekin Palestinians independent PLO delegation ke roop mein officially participate nahi kar rahe the. Unhe Jordanian-Palestinian joint delegation ke part ke roop mein shamil kiya gaya tha.
+
+PLO ke direct official participation par restrictions bhi negotiations ki ek important limitation thi.
+
+6. Conference ke Baad Kya Hua?
+
+Madrid Conference ke baad bilateral negotiations Washington, D.C. mein continue hui.
+
+January 1992 mein multilateral negotiations ka process bhi shuru hua.
+
+In diplomatic efforts ne aage chal kar Israel aur PLO ke beech secret negotiations ka raasta khola, jinka result September 1993 mein Oslo Accords ke roop mein saamne aaya.
+
+Historical Significance
+
+Madrid Peace Conference ne Arab-Israeli conflict ke parties ko direct negotiations ke liye ek international platform diya.
+
+Isne 1990s ke Middle East peace process ki foundation rakhi.
+
+Lekin conference se Palestinian refugee question, Jerusalem, settlements aur final borders ka permanent solution nahi nikla.
+
+Research Note: Madrid Conference 30 October se 1 November 1991 tak hui. Yeh United States aur Soviet Union ke joint sponsorship mein thi, United Nations ke direct auspices mein nahi. UN Secretary-General ka representative observer ke roop mein present tha. Palestinian delegation ki joint Jordanian-Palestinian structure ko accurately explain karein.
