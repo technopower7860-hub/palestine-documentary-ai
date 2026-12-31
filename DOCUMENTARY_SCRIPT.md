@@ -1092,3 +1092,56 @@ Resolution 3237 ne PLO ko UN proceedings mein observer status diya.
 Yeh developments Palestinian question ke diplomatic aur political history mein important milestones the.
 
 Research Note: Resolution 3210, 3236 aur 3237 ko alag-alag documents ke roop mein cite karein. PLO ka observer status full UN membership ke barabar nahi tha. Resolution 3236 ke rights ko Assembly ke resolution ke roop mein describe karein.
+
+Chapter 15: UN Committee on Palestinian Rights (1975)
+
+1. Committee ki Sthapna
+
+1974 mein General Assembly ne Resolution 3236 (XXIX) ke through Palestinian people's inalienable rights ko reaffirm kiya tha.
+
+Lekin 1975 tak in rights ko practically implement karne ki direction mein progress nahi hui thi.
+
+Is situation ko dekhte hue 10 November 1975 ko United Nations General Assembly ne Resolution 3376 (XXX) adopt kiya.
+
+Is resolution ke through Committee on the Exercise of the Inalienable Rights of the Palestinian People (CEIRPP) ki sthapna hui.
+
+2. Committee ke Objectives
+
+General Assembly ne committee ko Palestinian people's rights ke implementation ke liye recommendations taiyar karne ki responsibility di.
+
+Iske main objectives the:
+
+1. Palestinian people's right to self-determination ko support karna.
+2. National independence aur sovereignty ke right ko promote karna.
+3. Displaced Palestinians ke return ke right par recommendations dena.
+4. Palestinian people's rights ko implement karne ke liye practical programme suggest karna.
+
+3. Committee ka Structure
+
+Resolution 3376 ke mutabik committee mein 20 United Nations Member States hone the.
+
+General Assembly ne 17 December 1975 ko committee ke original members appoint kiye.
+
+Senegal ke Ambassador Médoune Fall committee ke first Chairman bane.
+
+4. PLO ke Saath Committee ka Sambandh
+
+Committee ko Palestine Liberation Organization (PLO) se suggestions aur proposals receive karne ka authority diya gaya.
+
+Isi period mein General Assembly ne Resolution 3375 (XXX) bhi adopt kiya, jisme PLO ko United Nations ke auspices mein Middle East se related efforts aur conferences mein other parties ke saath equal footing par participate karne ke liye invite karne ki baat kahi gayi.
+
+5. Committee ki Recommendations
+
+Committee ko apni report aur recommendations 1 June 1976 tak submit karne ko kaha gaya.
+
+Iska purpose Palestinian people's recognized rights ko implement karne ke liye practical steps suggest karna tha.
+
+Committee ki recommendations ko General Assembly ne support kiya, lekin Security Council mein unka implementation aage nahi badh saka.
+
+Historical Significance
+
+1975 mein committee ki establishment Palestinian question ke international diplomatic history mein ek important milestone thi.
+
+Isne Palestinian people's rights ko discuss karne aur unke implementation ke liye recommendations dene ka permanent institutional framework establish kiya.
+
+Research Note: Resolution 3376 (XXX) committee ki establishment se related hai, jabki Resolution 3375 (XXX) PLO ki participation se related hai. Dono resolutions ko documentary mein alag-alag explain karein. Committee ki recommendations ko implemented political settlement ke roop mein present na karein.
