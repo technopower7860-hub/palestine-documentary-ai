@@ -61,6 +61,11 @@ Source Record: UN General Assembly Resolution 194 (III)
 - Reporting period and geographic scope: Historical UN resolution concerning Palestine, adopted at the 186th plenary meeting on 11 December 1948.
 - Claim(s) supported: Paragraph 11 addresses the return of Palestinian refugees wishing to return to their homes and live at peace with their neighbours, compensation for property of those choosing not to return, and compensation for loss of or damage to property. It also instructs the Conciliation Commission to facilitate repatriation, resettlement, rehabilitation and payment of compensation.
 - Limitations / caveats: The source establishes the text of the resolution, not the extent of its subsequent implementation or the resolution of individual refugee claims.
+- - Relevant paragraph: 11
+- Relevant printed page: 24
+- Primary evidence: Original UN General Assembly Resolution 194 (III), English PDF.
+- Verification status: Paragraph 11 verified against the original UN document.
+- Historical limitation: The resolution records the UN General Assembly's position and recommendations; it does not establish that the provisions were fully implemented.
 - Date accessed: 31 December 2026
 
 Source Record: UN Mediator Progress Report (A/648)
