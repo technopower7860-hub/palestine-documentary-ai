@@ -947,3 +947,54 @@ Lekin humanitarian services aur education ke expansion se Palestinian refugee qu
 Return, resettlement aur compensation ke sawal ab bhi unresolved rahe.
 
 Research Note: 1950s ke programmes ko samajhte waqt UNRWA ke relief mandate, initial works plans aur baad mein education-health services ke badhte importance ko alag-alag samajhna zaroori hai. 1959 ke school figures historical records par based hain.
+
+Chapter 12: 1967 ka War aur Palestinian Displacement (1967)
+
+1. June 1967 ka Conflict
+
+June 1967 mein Israel aur neighbouring Arab countries — Egypt, Jordan aur Syria — ke beech armed conflict hua. Yeh conflict Six-Day War ke naam se jaana jaata hai.
+
+Conflict ke baad Israel ne Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem aur Syrian Golan Heights par military control hasil kiya.
+
+2. Palestinians ka Displacement
+
+1967 ke conflict ke dauran bahut se Palestinian log apne ghar chhodne par majboor hue. Kai log aise bhi the jo 1948 mein pehle hi apne ghar kho chuke the aur 1967 mein dobara displaced hue.
+
+United Nations ke historical records mein 1967 ke baad lagbhag aadhe million Palestinians ke displacement ka estimate diya gaya hai. Alag-alag reports mein figures aur counting methods mein antar milta hai.
+
+3. UN Security Council Resolution 237 (1967)
+
+14 June 1967 ko Security Council ne Resolution 237 adopt kiya.
+
+Is resolution mein conflict se prabhavit areas ke inhabitants ki safety aur welfare sunishchit karne aur displaced persons ki wapsi ko facilitate karne ki appeal ki gayi.
+
+4. UN Security Council Resolution 242 (1967)
+
+22 November 1967 ko Security Council ne Resolution 242 unanimously adopt kiya.
+
+Is resolution mein kuch important principles rakhe gaye:
+
+- War ke zariye territory acquire karne ki inadmissibility.
+- Recent conflict mein occupied territories se Israeli armed forces ki withdrawal.
+- Region ke har State ki sovereignty aur territorial integrity ka respect.
+- Refugee problem ka just settlement.
+
+Important: Resolution 242 mein Palestinian people ka naam explicitly mention nahi kiya gaya; ismein general term "refugee problem" use hua.
+
+5. UNRWA ki Nayi Responsibility
+
+1967 ke conflict ke baad UNRWA ke saamne humanitarian assistance ki additional responsibility aayi.
+
+General Assembly ne Resolution 2252 (ES-V), 4 July 1967 ke through 1967 hostilities ke result mein displaced persons ko assistance dene ke liye agency ke efforts ko endorse kiya.
+
+Isse UNRWA ke humanitarian work ka scope badha.
+
+Historical Significance
+
+1967 ka conflict Palestinian history mein ek major turning point tha. 1948 ke refugee crisis ke baad displacement ki ek aur badi wave aayi.
+
+Resolution 237 aur Resolution 242 ne displaced persons, occupied territories aur regional peace ke questions ko United Nations ke agenda par rakha.
+
+Lekin political settlement aur Palestinian refugee question ka permanent solution ab bhi unresolved raha.
+
+Research Note: Displacement figures ko estimates ke roop mein present karein. Resolution 237 aur Resolution 242 ke original texts ko documentary mein alag-alag cite karein. Resolution 242 ke general refugee wording ko Palestinian-specific wording ke roop mein present na karein.
