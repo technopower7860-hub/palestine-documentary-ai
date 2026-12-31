@@ -120,3 +120,16 @@ Evidence Record: UN General Assembly Resolution 194 (III)
 - Limitation: The resolution's text establishes what the General Assembly resolved; it does not by itself prove the subsequent implementation of its provisions.
 
 - Review date: 31 December 2026
+
+Evidence Record: UN Mediator Progress Report (A/648)
+
+- Claim ID: HIST-1948-NAKBA-001
+- Topic: Palestine Refugees, 1948
+- Primary source: United Nations Mediator, Progress Report on Palestine (A/648)
+- Publication year: 1948
+- Relevant section: Section V — Refugees
+- Relevant printed pages: 13–14
+- Official source: https://digitallibrary.un.org/record/703168?ln=en
+- Evidence: The report discusses the displacement of Arab refugees, their return to homes, property issues, and rehabilitation.
+- Verification status: Partially verified
+- Limitations: The report is a contemporary UN record. Its statements and estimates require independent corroboration.
