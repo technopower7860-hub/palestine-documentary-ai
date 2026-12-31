@@ -92,3 +92,10 @@ Evidence Record: UN General Assembly Resolution 181 (II)
 - Verification status: Partially verified — primary document checked; voting record and historical implementation require separate verification.
 - Limitation: A recommendation to adopt a plan does not by itself establish that the plan was fully implemented.
 - Review date: 31 December 2026
+  - Voting record: 33 in favour, 13 against, 10 abstentions.
+  - Vote date: 29 November 1947.
+  - Official voting source: https://digitallibrary.un.org/record/671195?ln=en
+  - Official resolution document: https://dppa.un.org/sites/default/files/ga_res_1811947.pdf
+  - Evidence checked: UN Digital Library voting summary and original resolution text.
+  - Verification status: Partially verified — resolution text and vote totals checked; implementation history requires further research.
+  - Limitation: Adoption of the resolution does not establish that the partition plan was fully implemented.
