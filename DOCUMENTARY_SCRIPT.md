@@ -1851,3 +1851,97 @@ Key Documents:
 - UN General Assembly Resolution ES-10/14 (8 December 2003).
 - ICJ Advisory Opinion (9 July 2004).
 - ICJ Case No. 131 — Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory.
+
+Chapter 27: Gaza Disengagement (2005) and Its Aftermath
+
+1. Background
+
+In 2004, Israeli Prime Minister Ariel Sharon introduced a unilateral disengagement plan.
+
+The plan proposed the evacuation of Israeli settlements from the Gaza Strip and four settlements in the northern West Bank.
+
+The Israeli Government stated that the plan was intended to improve security and change the situation in the absence of a negotiated peace agreement.
+
+2. Withdrawal from Gaza — 2005
+
+The disengagement process began on 15 August 2005.
+
+During the operation:
+
+- All 21 Israeli settlements in the Gaza Strip were evacuated.
+- Approximately 8,500 Israeli settlers left Gaza.
+- Israeli military installations and permanent forces were withdrawn.
+- Palestinian Authority security personnel moved into the evacuated areas.
+
+On 12 September 2005, Israel completed the withdrawal of its remaining military personnel and installations from the Gaza Strip.
+
+This ended Israel's permanent military presence inside Gaza settlements and bases.
+
+3. Withdrawal from Northern West Bank
+
+The disengagement plan also included four Israeli settlements in the northern West Bank:
+
+- Homesh
+- Sa-Nur
+- Ganim
+- Kadim
+
+Their evacuation and the end of Israel's permanent presence in those settlement areas were completed in September 2005.
+
+4. Agreement on Movement and Access
+
+On 15 November 2005, Israel and the Palestinian Authority reached the Agreement on Movement and Access.
+
+The agreement addressed:
+
+- Movement of people and goods.
+- Operation of the Rafah crossing between Gaza and Egypt.
+- Movement between Gaza and the West Bank.
+- Improvements in Palestinian exports and economic activity.
+
+However, practical difficulties and restrictions continued to affect movement and trade.
+
+5. Humanitarian and Economic Challenges
+
+After disengagement, Gaza continued to face serious humanitarian and economic difficulties.
+
+United Nations reports highlighted concerns involving:
+
+- Access to essential goods.
+- Movement of people.
+- Employment and economic activity.
+- Access to healthcare and other services.
+- The operation of border crossings.
+
+These challenges affected daily life and the prospects for economic recovery.
+
+6. The Question of Gaza's Legal Status
+
+Israel's 2005 withdrawal changed its physical military presence inside Gaza.
+
+However, the legal question of occupation remained disputed.
+
+In its 19 July 2024 Advisory Opinion, the International Court of Justice explained that the extent of Israel's continuing obligations under the law of occupation depended on the degree of authority and effective control it continued to exercise over Gaza after 2005.
+
+Therefore, the withdrawal did not end every legal and political question concerning Gaza.
+
+7. Historical Significance
+
+The 2005 disengagement was a major development in the Israeli-Palestinian conflict.
+
+It removed Israeli settlements and permanent military installations from inside Gaza, but it did not produce a final peace agreement.
+
+Questions concerning borders, movement, security, governance and Palestinian statehood remained unresolved.
+
+8. Conclusion
+
+The Gaza disengagement of 2005 marked a significant change in the situation on the ground.
+
+Although the withdrawal raised hopes for a new political phase, lasting peace and a comprehensive settlement remained unachieved.
+
+Key Documents:
+
+- Israeli Disengagement Plan (2004).
+- OCHA Gaza Disengagement Situation Report (12 September 2005).
+- Agreement on Movement and Access (15 November 2005).
+- ICJ Advisory Opinion (19 July 2024).
