@@ -3476,3 +3476,25 @@ The figures concerning pregnancy loss must be treated separately from confirmed 
 International humanitarian law requires all parties to distinguish civilians from combatants, protect civilians and take precautions to reduce civilian harm. Allegations of violations must be investigated, and responsibility must be determined through credible evidence and fair legal processes.
 
 A lasting solution requires protection for civilians, humanitarian access, accountability, respect for international law and a future in which Palestinians and Israelis can live with dignity and security.
+
+234 injuries report hui.
+Ceasefire ke baad 1,849 Palestinians ki maut report hui.
+Rubble se 861 bodies recover ki gayin.
+23 December tak ceasefire ke baad mare gaye bachchon ki sankhya 387 thi. 
+7. Documentary ke liye final source list
+UN OCHA — Gaza casualty report, 30 December 2026
+UN OCHA — Humanitarian Situation Report, 31 December 2026
+Palestinian Central Bureau of Statistics — December 2026
+UN OCHA — Children, aid workers and health workers
+United Nations — Reproductive health and fetal deaths
+End of year not Genocide! 
+Add Chapter 45: End of Year, Not End of Genocide
+
+- Add year-end Palestine documentary section.
+- Highlight the humanitarian crisis and civilian suffering.
+- Include children, women, elderly people and aid workers.
+- Add reported casualty figures and source references.
+- Include emotional year-end poetry.
+- Update documentary timeline through 31 December 2026.
+
+“Ek saal aur guzar gaya, magar cheekhein khamosh na hui… Duniya ne New Year manaya, aur Palestine ne apne bichhde hue apnon ko yaad kiya.” 🥀
