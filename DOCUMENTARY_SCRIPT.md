@@ -3091,3 +3091,111 @@ Key United Nations Documents:
 - General Assembly Resolution 77/247, 30 December 2022.
 - ICJ Advisory Opinion, 19 July 2024.
 - General Assembly Resolution ES-10/24, 18 September 2024.
+
+Chapter 41: Palestine, the United Nations and International Developments (2024–2025)
+
+Introduction
+
+The years 2024 and 2025 brought significant diplomatic, humanitarian and legal developments concerning Palestine.
+
+The United Nations continued discussions on Palestinian statehood, the humanitarian crisis in Gaza, the role of UNRWA and the implementation of international law.
+
+Despite diplomatic efforts, a lasting political settlement remained unresolved.
+
+Palestine's Bid for Full UN Membership
+
+On 18 April 2024, the United Nations Security Council considered a draft resolution recommending that the State of Palestine be admitted as a full member of the United Nations.
+
+The draft received 12 votes in favour, one against and two abstentions. However, the United States voted against it, exercising its veto.
+
+On 10 May 2024, the General Assembly adopted Resolution ES-10/23 by 143 votes in favour, 9 against and 25 abstentions.
+
+The resolution supported Palestine's qualification for UN membership and expanded its participation rights in the General Assembly. However, it did not itself grant full UN membership.
+
+Security Council Resolution 2735 (2024)
+
+On 10 June 2024, the Security Council adopted Resolution 2735.
+
+The resolution welcomed a proposed three-phase ceasefire agreement for Gaza.
+
+The proposed phases included:
+
+- An initial ceasefire and release of hostages.
+- Negotiations towards a permanent end to hostilities and the withdrawal of Israeli forces.
+- A multi-year reconstruction plan for Gaza.
+
+The resolution received 14 votes in favour, with Russia abstaining.
+
+The Humanitarian Role of UNRWA
+
+UNRWA continued to play a major role in providing humanitarian assistance to Palestine refugees.
+
+Its services included education, healthcare, food assistance and emergency relief.
+
+On 30 October 2024, the Security Council issued a statement emphasizing that UNRWA remained central to humanitarian assistance in Gaza.
+
+The Council expressed concern about legislation adopted by the Israeli Knesset concerning the Agency and emphasized the need to respect its UN mandate and humanitarian operations.
+
+General Assembly Resolution 79/81
+
+On 3 December 2024, the General Assembly adopted Resolution 79/81, titled "Peaceful Settlement of the Question of Palestine".
+
+The resolution reaffirmed support for a two-state solution, based on relevant UN resolutions and international law.
+
+It also emphasized the need to end the occupation that began in 1967 and achieve a just and lasting peace.
+
+General Assembly Decisions of December 2024
+
+On 11 December 2024, the General Assembly adopted two important resolutions during its tenth Emergency Special Session.
+
+Resolution ES-10/26 demanded an immediate, unconditional and permanent ceasefire in Gaza.
+
+Resolution ES-10/25 supported the mandate of UNRWA and called for the Agency to continue its work without restrictions.
+
+The ceasefire resolution received 158 votes in favour, 9 against and 13 abstentions.
+
+The UNRWA resolution received 159 votes in favour, 9 against and 11 abstentions.
+
+Developments During 2025
+
+In January 2025, a ceasefire and hostage-release agreement came into effect in Gaza.
+
+The United Nations welcomed the agreement and emphasized the importance of humanitarian assistance, civilian protection and the release of hostages.
+
+However, the ceasefire arrangement did not produce a lasting settlement. Hostilities resumed in March 2025, and humanitarian conditions again deteriorated.
+
+The United Nations continued calling for renewed diplomatic efforts, humanitarian access and respect for international humanitarian law.
+
+International Conference on the Two-State Solution
+
+In June 2025, the United Nations hosted a High-level International Conference for the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State Solution.
+
+The conference focused on practical steps towards implementing a two-state solution, addressing the humanitarian crisis and supporting Palestinian self-determination.
+
+It reflected continued international efforts to develop a political framework for peace.
+
+General Assembly Resolution ES-10/27
+
+On 12 June 2025, the General Assembly adopted Resolution ES-10/27, titled "Protection of civilians and upholding legal and humanitarian obligations".
+
+The resolution addressed the protection of civilians and the obligations of parties under international law.
+
+It formed part of the Assembly's continuing consideration of the situation in the Occupied Palestinian Territory.
+
+Conclusion
+
+The developments of 2024 and 2025 demonstrated the continuing importance of the United Nations in addressing the question of Palestine.
+
+Diplomatic initiatives, General Assembly resolutions, Security Council decisions and humanitarian operations remained central to international efforts.
+
+However, full Palestinian UN membership, a lasting ceasefire, reconstruction and a comprehensive political settlement remained major challenges.
+
+The United Nations continued to emphasize international law, civilian protection, Palestinian self-determination and a peaceful two-state solution.
+
+Key United Nations Documents:
+
+- General Assembly Resolution ES-10/23, 10 May 2024.
+- Security Council Resolution 2735 (2024), 10 June 2024.
+- General Assembly Resolution 79/81, 3 December 2024.
+- General Assembly Resolutions ES-10/25 and ES-10/26, 11 December 2024.
+- General Assembly Resolution ES-10/27, 12 June 2025.
