@@ -40,3 +40,14 @@ For each source record:
 - Claim(s) supported:
 - Limitations / caveats:
 - Date accessed:
+
+Source Record: UN General Assembly Resolution 181 (II)
+
+- Organization / author: United Nations General Assembly
+- Document title: Resolution 181 (II), Future government of Palestine
+- Publication date: 29 November 1947
+- URL: https://www.un.org/unispal/en/document/auto-insert-185393
+- Reporting period and geographic scope: Historical document concerning the future government of Palestine in 1947.
+- Claim(s) supported: The General Assembly recommended adoption and implementation of a Plan of Partition with Economic Union.
+- Limitations / caveats: This resolution records a recommendation. Its adoption alone does not prove that the plan was fully implemented.
+- Date accessed: 31 December 2026
