@@ -1365,4 +1365,4 @@ Iske baad Palestine ko kai countries ne recognize kiya aur Palestinian question 
 
 Lekin declaration aur international recognition ke bawajood sovereignty, territory, refugees aur final political settlement ke questions unresolved rahe.
 
-Research Note: Declaration of Independence 15 November 1988 ko Palestine National Council ne proclaim ki thi. Resolution 43/177 15 December 1988 ka UN General Assembly decision tha. Dono events ko ek hi event ke roop mein present na karein.
+Research Note: Declaration of Independence 15 November 1988 ko Palestine National Council ne proclaim ki thi. Resolution 43/177 15 December 1988 ka UN General Assembly decision tha. Dono events ko ek hi event ke roop mein present na karein. 
