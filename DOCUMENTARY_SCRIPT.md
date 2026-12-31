@@ -416,3 +416,93 @@ Narrator:
 अब अगला सवाल था — क्या नई बातचीत फिलिस्तीनी शरणार्थियों के भविष्य के लिए कोई ठोस रास्ता निकाल पाएगी?"
 
 END OF CHAPTER 5
+
+CHAPTER 6: GENEVA 1950 — THE REFUGEE QUESTION
+
+Opening Scene
+
+Visuals:
+
+- Geneva, Switzerland की ऐतिहासिक तस्वीरें।
+- United Nations के पुराने दस्तावेज़।
+- 1949–1950 के फिलिस्तीन के नक्शे।
+
+Narrator:
+
+"1949 के अंत में संयुक्त राष्ट्र का Conciliation Commission जिनेवा में अपना काम जारी रखने की तैयारी कर रहा था।
+
+फिलिस्तीन के शरणार्थियों का सवाल अब भी एक महत्वपूर्ण अंतरराष्ट्रीय मुद्दा था।
+
+1950 में आयोग ने बातचीत के नए तरीके तलाशने शुरू किए।"
+
+Section 1: Meetings Resume in Geneva
+
+Date: January 1950
+
+Narrator:
+
+"जनवरी 1950 में आयोग ने जिनेवा में अरब और इज़राइली प्रतिनिधिमंडलों के साथ अपनी बैठकें फिर शुरू कीं।
+
+आयोग ने दिसंबर 1949 में महासभा द्वारा पारित Resolutions 302 और 303 (IV) के संदर्भ में अपने अधिकार क्षेत्र और जिम्मेदारियों पर भी विचार किया।"
+
+Section 2: New Negotiation Procedure
+
+Date: 29 March 1950
+
+Narrator:
+
+"29 मार्च 1950 को आयोग ने संबंधित पक्षों के सामने बातचीत की एक नई प्रक्रिया के ठोस प्रस्ताव रखे।
+
+इस प्रक्रिया में Mixed Committees के माध्यम से सीधे बातचीत और आयोग की मध्यस्थता को एक साथ शामिल करने का प्रस्ताव था।
+
+इसका उद्देश्य लंबित मुद्दों पर बातचीत को अधिक व्यवस्थित बनाना था।"
+
+Section 3: The Refugee Question
+
+Narrator:
+
+"फिलिस्तीनी शरणार्थियों की वापसी, पुनर्वास और मुआवज़े का सवाल आयोग के काम का केंद्रीय हिस्सा बना रहा।
+
+लेकिन कूटनीतिक बातचीत और प्रस्तावों को वास्तविक समाधान नहीं समझा जा सकता था।
+
+इन मुद्दों पर आगे की कार्रवाई अभी बाकी थी।"
+
+Section 4: Historical Evidence
+
+Primary Document: UN Conciliation Commission for Palestine — Sixth Progress Report.
+
+Document Symbol: A/1255
+
+Publication Date: 29 May 1950
+
+Reporting Period: 9 December 1949 to 8 May 1950.
+
+Important Events:
+
+- January 1950: Meetings resumed in Geneva.
+- 29 March 1950: New negotiation procedure proposed.
+- May 1950: Commission considered and approved its progress report.
+
+Official Sources:
+
+https://www.un.org/unispal/en/document/auto-insert-184498
+
+https://www.un.org/unispal/document/auto-insert-210879/
+
+Research Note
+
+This report documents the Commission's activities, diplomatic proposals and negotiations. It does not establish that a final agreement on refugee repatriation or compensation was achieved.
+
+Closing Scene
+
+Narrator:
+
+"1950 में भी संयुक्त राष्ट्र समाधान की तलाश में लगा हुआ था।
+
+लेकिन फिलिस्तीनी शरणार्थियों का सवाल अभी समाप्त नहीं हुआ था।
+
+दिसंबर 1950 में संयुक्त राष्ट्र महासभा एक और महत्वपूर्ण प्रस्ताव पर विचार करने वाली थी।
+
+यह प्रस्ताव था Resolution 394 (V)।"
+
+END OF CHAPTER 6
