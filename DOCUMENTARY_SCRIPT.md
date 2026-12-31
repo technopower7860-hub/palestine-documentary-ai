@@ -1782,3 +1782,72 @@ Key Documents:
 - Arab Peace Initiative, Beirut Summit, 28 March 2002.
 - Quartet Road Map, UN document S/2003/529.
 - UN Security Council Resolution 1515 (2003), adopted on 19 November 2003.
+
+Chapter 26: International Court of Justice Advisory Opinion on the Separation Wall (2004)
+
+1. Background
+
+In 2002, Israel began constructing a barrier in and around parts of the West Bank.
+
+The barrier included concrete walls, fences and other associated infrastructure. Its route and impact became a major international legal and political issue.
+
+Palestinians raised concerns about its effects on land, movement, communities and access to essential services. Israel stated that the barrier was intended to address security concerns.
+
+2. United Nations General Assembly Request
+
+On 8 December 2003, the United Nations General Assembly adopted Resolution ES-10/14.
+
+Through this resolution, the General Assembly requested an advisory opinion from the International Court of Justice (ICJ) on the legal consequences of constructing the wall in the Occupied Palestinian Territory, including in and around East Jerusalem.
+
+3. ICJ Advisory Opinion — 9 July 2004
+
+On 9 July 2004, the ICJ delivered its Advisory Opinion.
+
+The Court concluded that the construction of the wall in the Occupied Palestinian Territory, including in and around East Jerusalem, and its associated regime were contrary to international law.
+
+The opinion was adopted by 14 votes to one.
+
+4. Main Legal Findings
+
+The Court concluded that:
+
+- The construction of the wall and its associated regime violated certain obligations under international humanitarian law and human rights law.
+- The construction seriously impeded the Palestinian people's right to self-determination.
+- Israel was under an obligation to end the violations, stop construction in the occupied territory and dismantle the sections situated there.
+- Israel was also under an obligation to make reparation for damage caused by the construction.
+
+The Court also stated that other states had obligations relating to ensuring respect for international humanitarian law.
+
+5. Impact on Palestinian Communities
+
+The Court examined the effects of the wall and its associated regime on everyday life.
+
+It identified restrictions affecting movement, access to work, healthcare, education and adequate living conditions.
+
+These findings made the humanitarian and legal consequences of the barrier an important subject of international discussion.
+
+6. Legal Nature of the Opinion
+
+The 2004 decision was an Advisory Opinion, not a judgment in a contentious case between two states.
+
+Advisory opinions provide authoritative legal guidance to the United Nations and are generally not binding in the same way as judgments in contentious cases.
+
+Nevertheless, the opinion carries significant legal authority and historical importance.
+
+7. Historical Significance
+
+The 2004 opinion became a major milestone in international legal discussion concerning the Israeli-Palestinian conflict.
+
+It addressed the relationship between occupation, international humanitarian law, human rights and the Palestinian people's right to self-determination.
+
+8. Conclusion
+
+The ICJ Advisory Opinion of 9 July 2004 placed the legal consequences of the separation wall before the international community.
+
+It remains an important reference in discussions about international law, Palestinian rights and the search for a peaceful settlement.
+
+Key Documents:
+
+- UN General Assembly Resolution ES-10/14 (8 December 2003).
+- ICJ Advisory Opinion (9 July 2004).
+- ICJ Case No. 131 — Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory.
