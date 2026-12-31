@@ -1648,3 +1648,56 @@ Is period mein humanitarian conditions aur civilian protection international con
 Yeh period 2000s ke Middle East diplomacy aur Two-State Solution ki international discussions ko samajhne ke liye important hai.
 
 Research Note: Second Intifada ki beginning 28 September 2000 se associate ki jaati hai. Iske end ki exact date par historical accounts mein differences hain; 2005 ko iska commonly cited concluding period maana jaata hai. UN resolutions ko unke original legal wording ke saath quote karein.
+
+Chapter 24: UN Security Council Resolution 1397 — The Two-State Vision (2002)
+
+1. Background
+
+By 2002, the Second Intifada had intensified the Israeli-Palestinian conflict. Violence, insecurity and the suffering of civilians increased international concern.
+
+Diplomatic efforts continued, with the United Nations and several international partners seeking a political solution.
+
+2. Resolution 1397 (2002)
+
+On 12 March 2002, the United Nations Security Council adopted Resolution 1397.
+
+The resolution affirmed a vision of a region where two states — Israel and Palestine — would live side by side within secure and recognized borders.
+
+This was an important moment because the Security Council explicitly expressed support for the two-state vision.
+
+3. Main Demands
+
+Resolution 1397:
+
+- Demanded an immediate end to all acts of violence, including terrorism, provocation, incitement and destruction.
+- Called on Israeli and Palestinian leaders to cooperate in implementing the Tenet work plan and the recommendations of the Mitchell Report.
+- Supported efforts by the UN Secretary-General and other international partners to stop violence and restart the peace process.
+
+The resolution was adopted by 14 votes in favour, with Syria abstaining.
+
+4. The International Quartet
+
+In 2002, an international diplomatic group known as the Quartet was established.
+
+Its members were:
+
+- United Nations
+- European Union
+- United States
+- Russian Federation
+
+The Quartet aimed to support negotiations and help advance a peaceful settlement.
+
+5. Historical Significance
+
+Resolution 1397 did not establish a Palestinian state, determine final borders or resolve the conflict.
+
+However, it gave the two-state vision clear recognition in a Security Council resolution and became an important foundation for later diplomatic efforts.
+
+6. Conclusion
+
+Resolution 1397 represented an important diplomatic milestone in 2002. It reaffirmed the international vision of two states living side by side in peace and security.
+
+Yet, despite international efforts, a lasting political settlement remained difficult to achieve.
+
+Key Document: United Nations Security Council Resolution 1397 (2002), adopted on 12 March 2002.
