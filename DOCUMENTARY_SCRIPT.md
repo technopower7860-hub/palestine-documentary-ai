@@ -1314,3 +1314,55 @@ First Intifada ne Palestinian political movement ko international attention dila
 Is movement ne 1990s ke peace process ke political background ko shape karne mein important role play kiya.
 
 Research Note: First Intifada ki starting date 9 December 1987 hai. Iska main phase 1993 ke beech tak raha. Resolution 605, 607 aur 608 ke original texts ko primary sources ke roop mein use karein.**
+
+Chapter 19: Palestinian Declaration of Independence (1988)
+
+1. Algiers Conference
+
+12 se 15 November 1988 tak Palestine National Council (PNC) ka 19th extraordinary session Algiers, Algeria mein hua.
+
+Is meeting mein Palestinian leadership ne political independence aur future statehood se related important decisions liye.
+
+2. Declaration of Independence — 15 November 1988
+
+15 November 1988 ko Palestine National Council ne Palestinian Declaration of Independence proclaim ki.
+
+Is declaration mein State of Palestine ki establishment announce ki gayi aur Jerusalem ko capital declare kiya gaya.
+
+Declaration ne Palestinian people's right to self-determination aur independent national state ki demand ko international attention mein la diya.
+
+3. Political Communiqué
+
+PNC ne Declaration ke saath ek Political Communiqué bhi adopt kiya.
+
+Ismein comprehensive political settlement, United Nations Charter aur international law ke principles ke basis par peace process aage badhane ki baat kahi gayi.
+
+Palestinian leadership ne UN Security Council Resolutions 242 (1967) aur 338 (1973) ko political settlement ke framework mein accept karne ka position bhi express kiya.
+
+4. United Nations General Assembly Resolution 43/177
+
+15 December 1988 ko United Nations General Assembly ne Resolution 43/177 adopt kiya.
+
+Is resolution mein:
+
+1. Palestine National Council ke 15 November 1988 ke declaration ko acknowledge kiya gaya.
+2. Palestinian people ko 1967 se occupied territory par sovereignty exercise karne mein enable karne ki need reaffirm ki gayi.
+3. United Nations system mein "Palestine" designation ko "Palestine Liberation Organization" ki jagah use karne ka decision liya gaya.
+
+Yeh resolution 104 votes in favour, 2 against aur 36 abstentions ke saath adopt hua.
+
+5. Kya Palestine UN ka Full Member Ban Gaya Tha?
+
+Nahi. Resolution 43/177 ne Palestine ki proclamation ko acknowledge kiya aur UN system mein designation change kiya.
+
+Isse Palestine ko United Nations ka full Member State status nahi mila. PLO ka observer status aur functions continue rahe.
+
+Historical Significance
+
+1988 ki Declaration ne Palestinian national aspirations aur independent statehood ke claim ko international diplomacy ke centre mein la diya.
+
+Iske baad Palestine ko kai countries ne recognize kiya aur Palestinian question par international diplomatic engagement aage badha.
+
+Lekin declaration aur international recognition ke bawajood sovereignty, territory, refugees aur final political settlement ke questions unresolved rahe.
+
+Research Note: Declaration of Independence 15 November 1988 ko Palestine National Council ne proclaim ki thi. Resolution 43/177 15 December 1988 ka UN General Assembly decision tha. Dono events ko ek hi event ke roop mein present na karein.
