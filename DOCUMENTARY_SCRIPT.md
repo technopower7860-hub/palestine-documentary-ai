@@ -1046,3 +1046,49 @@ Historical Significance
 Resolution 338, 339 aur 340 ne ceasefire aur peacekeeping efforts ko support kiya, jabki Geneva Conference ne diplomatic negotiations ke liye ek international platform provide kiya.
 
 Research Note: Resolution 338 ka original text, Resolution 340 ke through UNEF II ki establishment aur Resolution 344 ke through Geneva Conference ka support — in teeno ko alag historical developments ke roop mein document karein.
+
+Chapter 14: 1974 — Palestinian People ke Rights aur PLO ki UN mein Recognition
+
+1. Palestine Question dobara UN Agenda par
+
+1974 mein Palestinian question United Nations General Assembly ke 29th session mein ek separate agenda item ke roop mein wapas aaya.
+
+14 October 1974 ko General Assembly ne Resolution 3210 (XXIX) adopt kiya. Ismein Palestine Liberation Organization (PLO) ko Palestinian people ka representative maante hue Palestine question par Assembly ki discussions mein participate karne ke liye invite kiya gaya.
+
+2. Yasser Arafat ka UN Address
+
+13 November 1974 ko PLO Chairman Yasser Arafat ne United Nations General Assembly ko address kiya.
+
+Yeh ek significant diplomatic moment tha, kyunki Palestinian political representation ka issue international platform par directly saamne aaya.
+
+3. Resolution 3236 (XXIX) — Palestinian People's Rights
+
+22 November 1974 ko General Assembly ne Resolution 3236 (XXIX) adopt kiya.
+
+Is resolution mein Palestinian people ke inalienable rights ko reaffirm kiya gaya:
+
+1. Bina external interference ke self-determination ka right.
+2. National independence aur sovereignty ka right.
+3. Apne un gharon aur properties mein return ka right, jahan se Palestinians displaced hue the.
+
+Resolution ne yeh bhi recognize kiya ki Palestinian people Middle East mein just aur lasting peace establish karne ki process ka principal party hai.
+
+4. Resolution 3237 (XXIX) — PLO ko Observer Status
+
+22 November 1974 ko hi General Assembly ne Resolution 3237 (XXIX) adopt kiya.
+
+Iske through PLO ko United Nations General Assembly aur UN ke auspices mein hone wali international conferences mein observer ke roop mein participate karne ke liye invite kiya gaya.
+
+Important distinction: Observer status ka matlab UN ka full member State banna nahi tha. Iska matlab tha ki PLO ko UN proceedings mein observer ke roop mein participate karne ka adhikar diya gaya.
+
+5. Historical Significance
+
+1974 ke decisions ne Palestinian people ke political rights aur representation ko United Nations ke international agenda par ek prominent position di.
+
+Resolution 3236 ne self-determination, independence, sovereignty aur return ke rights ko reaffirm kiya.
+
+Resolution 3237 ne PLO ko UN proceedings mein observer status diya.
+
+Yeh developments Palestinian question ke diplomatic aur political history mein important milestones the.
+
+Research Note: Resolution 3210, 3236 aur 3237 ko alag-alag documents ke roop mein cite karein. PLO ka observer status full UN membership ke barabar nahi tha. Resolution 3236 ke rights ko Assembly ke resolution ke roop mein describe karein.
