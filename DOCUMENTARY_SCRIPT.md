@@ -2029,3 +2029,98 @@ Key Documents:
 - United Nations Report A/61/80–E/2006/72.
 - Middle East Quartet Statement, 26 January 2006.
 - United Nations Committee Report A/61/35.
+
+Chapter 29: Palestinian Political Division (2007) — Gaza and the West Bank
+
+1. Background
+
+Following the 2006 Palestinian Legislative Council elections, political tensions between Fatah and Hamas continued to increase.
+
+Both movements disagreed over political authority, security institutions, government policy and relations with Israel and the international community.
+
+These disagreements created serious difficulties for Palestinian governance.
+
+2. The Mecca Agreement — February 2007
+
+On 8 February 2007, representatives of Fatah and Hamas signed the Mecca Agreement in Saudi Arabia.
+
+The agreement was intended to end internal Palestinian fighting and establish a national unity government.
+
+In March 2007, a Palestinian National Unity Government was formed under Prime Minister Ismail Haniyeh.
+
+However, disagreements between the two movements continued.
+
+3. Political Division — June 2007
+
+In June 2007, renewed internal fighting took place in the Gaza Strip.
+
+By mid-June, Hamas had established de facto control over Gaza.
+
+On 14 June 2007, Palestinian Authority President Mahmoud Abbas declared a state of emergency and dismissed the National Unity Government.
+
+A new emergency government was subsequently formed under Prime Minister Salam Fayyad, based in the West Bank.
+
+4. Two Separate Governing Authorities
+
+After these events, Palestinian political administration became divided:
+
+West Bank
+
+The Palestinian Authority, led by President Mahmoud Abbas, continued governing parts of the West Bank through its institutions and government.
+
+Gaza Strip
+
+Hamas established a separate de facto governing administration in Gaza.
+
+This division weakened Palestinian political unity and complicated efforts to reach a comprehensive peace agreement.
+
+5. Movement Restrictions and Humanitarian Situation
+
+Following the June 2007 takeover, Israel significantly intensified restrictions on the movement of people and goods into and out of Gaza.
+
+Egypt also restricted movement through its crossing with Gaza.
+
+These restrictions, together with other political and economic difficulties, had serious consequences for civilian life.
+
+United Nations agencies reported concerns involving:
+
+- Access to essential goods.
+- Healthcare and medical travel.
+- Employment and economic activity.
+- Education and public services.
+- Humanitarian assistance.
+
+6. International Response
+
+The United Nations and international partners expressed concern about Palestinian political division and the deteriorating humanitarian situation.
+
+International efforts continued to support Palestinian institutions, provide humanitarian assistance and encourage reconciliation between Fatah and Hamas.
+
+However, political differences remained unresolved.
+
+7. Long-Term Consequences
+
+The division between Gaza and the West Bank became one of the major challenges facing Palestinian politics.
+
+It affected:
+
+- Palestinian national unity.
+- Political representation.
+- Government administration.
+- Security coordination.
+- Peace negotiations.
+- Economic and humanitarian conditions.
+
+Repeated reconciliation initiatives were announced in later years, but lasting political reunification remained difficult.
+
+8. Conclusion
+
+The events of 2007 marked a major turning point in modern Palestinian political history.
+
+The division between the Gaza Strip and the West Bank created separate governing arrangements and added another major obstacle to achieving a comprehensive political settlement.
+
+Key Documents:
+
+- Mecca Agreement (8 February 2007).
+- UN OCHA Humanitarian Monitor, June 2007.
+- UN Secretary-General Report on Assistance to the Palestinian People (2007).
