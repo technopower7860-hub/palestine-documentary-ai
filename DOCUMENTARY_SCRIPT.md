@@ -901,3 +901,49 @@ UNRWA ki sthapna ne Palestinian refugee crisis ko international humanitarian con
 Lekin humanitarian assistance milna refugee problem ka permanent political solution nahi tha. Refugees ke return, resettlement aur compensation jaise sawal alag se unresolved rahe.
 
 Research Note: Resolution 302 (IV) UNRWA ki establishment ka primary source hai. UNRWA ke official historical records ke mutabik agency ne 1 May 1950 se operations shuru kiye. Humanitarian assistance aur permanent political settlement ko alag-alag samajhna zaroori hai.
+
+Chapter 11: UNRWA ka Badalta Hua Role — Relief se Education aur Healthcare tak (1950–1959)
+
+May 1950 mein UNRWA ne apne operations shuru kiye. Shuruaat mein agency ka sabse bada focus Palestinian refugees ko food, shelter, clothing aur basic medical assistance dena tha.
+
+United Nations ko ummeed thi ki relief ke saath-saath employment aur development programmes ke zariye refugees dheere-dheere apne pairon par khade ho sakenge.
+
+1. Works Programmes ki Shuruaat
+
+UNRWA ke initial plan mein public works aur economic development projects shamil the. Inka purpose refugees ke liye employment opportunities banana aur unki economic conditions ko improve karna tha.
+
+Lekin regional economic difficulties aur resettlement ko lekar refugees aur anya stakeholders ke virodh ke kaaran ye programmes apne expected objectives hasil nahi kar sake.
+
+2. Education par Badhata Dhyan
+
+1950s ke dauran education UNRWA ke kaam ka ek important hissa ban gayi.
+
+Agency ne refugee children ke liye elementary education aur vocational training ko badhava diya. Isse refugees ko future employment ke liye skills aur knowledge hasil karne ka mauka mila.
+
+1959 mein UNRWA ke elementary schools mein 101,462 students padh rahe the. Iske alawa 40,906 students government aur private schools mein agency ki assistance se padh rahe the.
+
+3. Healthcare aur Public Health
+
+Refugee camps mein overcrowding, sanitation ki kami aur infectious diseases badi challenges thi.
+
+UNRWA ne basic healthcare, vaccination programmes, maternal and child health services aur nutrition assistance par dhyan diya.
+
+In efforts ka purpose refugees, khaaskar bachchon aur mahilaon, ki health conditions ko improve karna tha.
+
+4. Human Development ki Taraf Badlav
+
+1950s ke beech tak UNRWA ka focus sirf emergency relief tak seemit nahi raha.
+
+Education, healthcare, vocational training aur social services agency ke long-term programmes ka important hissa ban gaye.
+
+Is tarah UNRWA dheere-dheere ek aisi agency ke roop mein develop hui jo refugees ki daily needs ke saath unke human development par bhi kaam karti thi.
+
+Historical Significance
+
+1950s ka daur UNRWA ke institutional development mein important tha. Initial works programmes ki limitations ke baad education aur healthcare par badhta focus agency ke kaam ki direction mein ek bada badlav tha.
+
+Lekin humanitarian services aur education ke expansion se Palestinian refugee question ka permanent political solution nahi nikla.
+
+Return, resettlement aur compensation ke sawal ab bhi unresolved rahe.
+
+Research Note: 1950s ke programmes ko samajhte waqt UNRWA ke relief mandate, initial works plans aur baad mein education-health services ke badhte importance ko alag-alag samajhna zaroori hai. 1959 ke school figures historical records par based hain.
