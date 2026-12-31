@@ -106,3 +106,16 @@ Source Record: UN Conciliation Commission for Palestine — First Progress Repor
 - Limitations / caveats: Meetings and discussions do not establish that a final settlement was achieved.
 - Verification status: Verified against the official UN report.
 - Official URL: https://www.un.org/unispal/document/auto-insert-211334/
+Source Record: UN Conciliation Commission for Palestine – Third Progress Report (A/927)
+
+- Organization / author: United Nations Conciliation Commission for Palestine.
+- Document title: Third Progress Report.
+- Document symbol: A/927.
+- Publication date: 21 June 1949.
+- Reporting period: 9 April to 8 June 1949.
+- Relevant event: Lausanne Conference, Switzerland.
+- Relevant date: First meeting held on 27 April 1949.
+- Claims supported: Egypt, Jordan, Lebanon, Syria and Israel accepted the Commission's proposal to send delegations to Lausanne. Discussions covered refugees, Jerusalem and other outstanding questions.
+- Limitations / caveats: Participation in meetings does not prove that a final peace settlement was achieved.
+- Verification status: Verified against the original UN report.
+- Official URL: https://digitallibrary.un.org/record/1327837
