@@ -1576,3 +1576,75 @@ Oslo II ne Palestinian Authority ko limited self-government ki responsibilities 
 Yeh agreement Palestinian self-government ke development aur unresolved final-status questions dono ko samajhne ke liye important hai.
 
 Research Note: Oslo II 28 September 1995 ko Washington, D.C. mein sign hua. Areas A, B aur C ki responsibilities ko agreement ke Articles XI, XIII aur XVII ke basis par explain karein. Is agreement ko independent Palestinian state ki establishment ke roop mein present na karein.
+
+Chapter 23: Second Intifada — Al-Aqsa Intifada (2000–2005)
+
+1. Background: Oslo Peace Process ki Mushkilein
+
+1993 ke Oslo Accords ke baad Israel aur PLO ke beech permanent peace settlement ki negotiations honi thi.
+
+Lekin Jerusalem, Palestinian refugees, Israeli settlements, borders aur security jaise important issues par agreement nahi ho saka.
+
+July 2000 mein Camp David Summit bhi kisi final agreement tak nahi pahunchi.
+
+2. Second Intifada ki Shuruaat
+
+28 September 2000 ko Israeli opposition leader Ariel Sharon ne Jerusalem ke Al-Haram Al-Sharif compound ka visit kiya.
+
+Is visit ke baad protests aur confrontations shuru hue. Situation tezi se badhi aur Palestinian territories mein widespread uprising phail gayi.
+
+Is movement ko Second Intifada ya Al-Aqsa Intifada kaha gaya.
+
+3. Humanitarian Crisis
+
+2000 se 2005 ke dauran conflict ke kaaran Palestinian aur Israeli civilians prabhavit hue.
+
+Palestinian territories mein:
+
+- Movement restrictions badhi.
+- Schools aur healthcare services prabhavit hui.
+- Employment aur economic activities ko nuksan hua.
+- Kai families displacement aur humanitarian difficulties ka saamna karne lagi.
+
+4. UN Security Council Resolution 1322 (2000)
+
+7 October 2000 ko Security Council ne Resolution 1322 adopt kiya.
+
+Ismein:
+
+- Violence ki condemnation ki gayi.
+- Palestinian civilians ke khilaf excessive use of force par concern express kiya gaya.
+- Fourth Geneva Convention ke obligations ka respect karne par zor diya gaya.
+- Peace negotiations ko dobara shuru karne ki appeal ki gayi.
+
+Yeh resolution 14 votes ke favour mein aur zero against pass hua; United States ne abstain kiya.
+
+5. Mitchell Report (2001)
+
+2001 mein George J. Mitchell ki chairmanship mein ek fact-finding committee ne apni report submit ki.
+
+Report mein violence rokne, confidence-building measures lene aur meaningful negotiations dobara shuru karne ki recommendations di gayi.
+
+6. UN Security Council Resolution 1435 (2002)
+
+24 September 2002 ko Security Council ne Resolution 1435 adopt kiya.
+
+Ismein Israel se Ramallah ke aas-paas military measures rokne aur September 2000 se pehle ki positions ki taraf forces withdraw karne ki demand ki gayi.
+
+Resolution ne Palestinian Authority se civilians par terrorist attacks ke zimmedar logon ko justice ke saamne laane ke commitment ko bhi fulfil karne ko kaha.
+
+7. Second Intifada ka Ant
+
+2005 mein political aur diplomatic developments ke baad Second Intifada ka main phase dheere-dheere khatam hua.
+
+Lekin conflict ke fundamental issues — occupation, borders, settlements, refugees, Jerusalem aur Palestinian statehood — unresolved rahe.
+
+Historical Significance
+
+Second Intifada ne Oslo peace process ki limitations ko saamne la diya.
+
+Is period mein humanitarian conditions aur civilian protection international concern ka major subject ban gaye.
+
+Yeh period 2000s ke Middle East diplomacy aur Two-State Solution ki international discussions ko samajhne ke liye important hai.
+
+Research Note: Second Intifada ki beginning 28 September 2000 se associate ki jaati hai. Iske end ki exact date par historical accounts mein differences hain; 2005 ko iska commonly cited concluding period maana jaata hai. UN resolutions ko unke original legal wording ke saath quote karein.
