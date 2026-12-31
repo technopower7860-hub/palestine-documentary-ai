@@ -2902,3 +2902,103 @@ Key United Nations Documents:
 - General Assembly Resolution 77/123 — Assistance to Palestine Refugees.
 - General Assembly Resolution 77/247 — Request for an ICJ Advisory Opinion.
 - Security Council report S/2022/945 — Developments concerning Resolution 2334.
+
+Chapter 39: The 2023 Israel–Palestine Escalation and International Response
+
+Background to the Escalation
+
+The year 2023 witnessed a major escalation in the Israel–Palestine conflict. Tensions had already increased across the occupied West Bank, including East Jerusalem, while political negotiations remained stalled.
+
+Settlement expansion, restrictions, security operations and recurring violence continued to create serious concerns for the United Nations.
+
+The Events of 7 October 2023
+
+On 7 October 2023, Hamas and other Palestinian armed groups launched a large-scale attack on Israel.
+
+Israeli civilians and members of the security forces were killed, and people were taken hostage and transported into Gaza.
+
+The United Nations Secretary-General António Guterres condemned the attacks, particularly the killing and abduction of civilians. He called for the immediate and unconditional release of all hostages.
+
+Israel's Military Operations in Gaza
+
+Following the 7 October attacks, Israel launched extensive military operations in the Gaza Strip.
+
+The resulting conflict caused widespread destruction and a severe humanitarian emergency. Homes, hospitals, schools and essential infrastructure were affected.
+
+The United Nations repeatedly emphasized that civilians must be protected and that all parties must comply with international humanitarian law.
+
+The Humanitarian Crisis
+
+The humanitarian situation in Gaza deteriorated rapidly.
+
+United Nations agencies reported serious shortages of food, clean water, electricity, medical supplies and fuel. Large numbers of Palestinians were displaced from their homes.
+
+Humanitarian organizations called for safe and sustained access to deliver essential assistance.
+
+The United Nations also expressed concern about the safety of humanitarian workers and medical personnel.
+
+United Nations General Assembly Resolution ES-10/21
+
+On 27 October 2023, the General Assembly adopted Resolution ES-10/21 during its resumed tenth Emergency Special Session.
+
+The resolution, titled "Protection of civilians and upholding legal and humanitarian obligations", called for an immediate, durable and sustained humanitarian truce leading to a cessation of hostilities.
+
+It also emphasized the protection of civilians, humanitarian access and compliance with international law.
+
+The resolution was adopted by 120 votes in favour, 14 against and 45 abstentions.
+
+Security Council Resolution 2712 (2023)
+
+On 15 November 2023, the Security Council adopted Resolution 2712.
+
+The resolution called for urgent and extended humanitarian pauses and corridors throughout the Gaza Strip.
+
+It also demanded the immediate and unconditional release of all hostages and called for compliance with international humanitarian law, particularly the protection of children and civilians.
+
+The resolution received 12 votes in favour, none against and three abstentions.
+
+The Secretary-General Invokes Article 99
+
+On 6 December 2023, Secretary-General António Guterres invoked Article 99 of the United Nations Charter.
+
+This provision allows the Secretary-General to bring matters that may threaten international peace and security to the attention of the Security Council.
+
+Guterres warned that the continuing hostilities and worsening humanitarian conditions in Gaza posed a serious threat to international peace and security.
+
+This was a significant diplomatic step in the United Nations response.
+
+General Assembly Resolution ES-10/22
+
+On 12 December 2023, the General Assembly adopted Resolution ES-10/22.
+
+The resolution demanded an immediate humanitarian ceasefire in Gaza, the immediate and unconditional release of all hostages and the provision of humanitarian access.
+
+It was adopted by 153 votes in favour, 10 against and 23 abstentions.
+
+The vote demonstrated substantial international support for an immediate humanitarian ceasefire.
+
+Security Council Resolution 2720 (2023)
+
+On 22 December 2023, the Security Council adopted Resolution 2720.
+
+The resolution demanded the immediate, safe and unhindered delivery of humanitarian assistance at scale to Palestinian civilians throughout Gaza.
+
+It also requested the appointment of a Senior Humanitarian and Reconstruction Coordinator for Gaza and the establishment of a United Nations mechanism to accelerate humanitarian relief deliveries.
+
+The resolution was adopted by 13 votes in favour, none against and two abstentions.
+
+Conclusion
+
+The events of 2023 marked a major turning point in the Israel–Palestine conflict.
+
+The United Nations repeatedly called for civilian protection, the release of hostages, humanitarian access and respect for international law.
+
+However, the humanitarian crisis and the absence of a lasting political settlement remained major challenges as the year ended.
+
+Key United Nations Documents:
+
+- General Assembly Resolution ES-10/21, 27 October 2023.
+- Security Council Resolution 2712 (2023), 15 November 2023.
+- General Assembly Resolution ES-10/22, 12 December 2023.
+- Security Council Resolution 2720 (2023), 22 December 2023.
+- Secretary-General's letter invoking Article 99, 6 December 2023.
