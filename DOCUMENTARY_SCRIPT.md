@@ -1145,3 +1145,47 @@ Historical Significance
 Isne Palestinian people's rights ko discuss karne aur unke implementation ke liye recommendations dene ka permanent institutional framework establish kiya.
 
 Research Note: Resolution 3376 (XXX) committee ki establishment se related hai, jabki Resolution 3375 (XXX) PLO ki participation se related hai. Dono resolutions ko documentary mein alag-alag explain karein. Committee ki recommendations ko implemented political settlement ke roop mein present na karein.
+
+Chapter 16: International Day of Solidarity with the Palestinian People (1977)
+
+1. 1977 ka United Nations Decision
+
+2 December 1977 ko United Nations General Assembly ne Resolution 32/40 B adopt kiya.
+
+Is resolution ke through 29 November ko har saal International Day of Solidarity with the Palestinian People ke roop mein observe karne ka decision liya gaya.
+
+2. 29 November ki Historical Importance
+
+29 November ki date chunne ka ek historical reason tha.
+
+Isi din 1947 mein United Nations General Assembly ne Resolution 181 (II) adopt kiya tha, jise Partition Plan ke naam se jaana jaata hai.
+
+Is resolution mein Palestine mein ek Arab State aur ek Jewish State establish karne ka proposal diya gaya tha. Jerusalem ke liye ek special international regime propose kiya gaya tha.
+
+3. International Solidarity ka Purpose
+
+Is observance ka purpose international community ka dhyan Palestinian question aur Palestinian people's rights ki taraf dilana tha.
+
+Is din United Nations mein special meetings, official statements aur cultural programmes organize kiye jaane lage.
+
+Member States aur organizations ko bhi is observance ko support aur publicize karne ke liye encourage kiya gaya.
+
+4. Special Unit on Palestinian Rights
+
+Resolution 32/40 A ke through United Nations Secretariat mein Special Unit on Palestinian Rights establish karne ka decision bhi liya gaya.
+
+Is unit ko Palestinian rights se related studies aur publications prepare karne aur annual Solidarity Day organize karne mein madad karne ki responsibility di gayi.
+
+5. Pehla Annual Observance
+
+Resolution 32/40 B ke baad 29 November 1978 ko pehla annual International Day of Solidarity observe kiya gaya.
+
+Tab se yeh date United Nations ke annual calendar ka hissa bani hui hai.
+
+Historical Significance
+
+1977 ka decision Palestinian question ko international attention mein banaye rakhne ka ek important diplomatic aur institutional step tha.
+
+Isne Palestinian people's rights, political representation aur just solution ke issue par international discussion ko ek regular platform diya.
+
+Research Note: Resolution 32/40 A aur 32/40 B ke roles alag hain. Part A Special Unit on Palestinian Rights se related hai, jabki Part B 29 November ke annual observance se related hai. Pehla annual observance 1978 mein hua.
