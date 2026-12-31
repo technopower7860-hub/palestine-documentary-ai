@@ -207,3 +207,112 @@ Narrator:
 इन सवालों का जवाब जानने के लिए हमें 1949 की आगे की UN Progress Reports की जाँच करनी होगी।"
 
 END OF CHAPTER 3
+
+CHAPTER 4: NEGOTIATIONS AND THE UNRESOLVED REFUGEE QUESTION (1949)
+
+Opening Scene
+
+Visuals:
+
+- Lausanne Conference की ऐतिहासिक तस्वीरें।
+- United Nations के 1949 के दस्तावेज़।
+- फिलिस्तीन का ऐतिहासिक नक्शा।
+
+Narrator:
+
+"1949 में Lausanne Conference के माध्यम से फिलिस्तीन विवाद का समाधान खोजने के प्रयास जारी थे।
+
+लेकिन बातचीत के सामने कई कठिन मुद्दे थे।
+
+इनमें सबसे महत्वपूर्ण थे शरणार्थियों का भविष्य, क्षेत्रीय सीमाएँ और यरुशलम की स्थिति।"
+
+Section 1: Negotiations Resume
+
+Date: 18 July 1949
+
+Narrator:
+
+"18 जुलाई 1949 को Lausanne में बातचीत का दूसरा चरण शुरू हुआ।
+
+UN Conciliation Commission की Fourth Progress Report के अनुसार, इज़राइल के प्रतिनिधिमंडल ने कुछ शर्तों के साथ शरणार्थियों के सवाल को पहले चर्चा का विषय बनाने पर सहमति जताई।
+
+वहीं अरब प्रतिनिधिमंडलों ने क्षेत्रीय सवालों पर अपनी स्थिति स्पष्ट रूप से प्रस्तुत की।"
+
+Section 2: The Memorandum of 15 August
+
+Visual: Historical UN memorandum.
+
+Narrator:
+
+"15 अगस्त 1949 को आयोग ने संबंधित प्रतिनिधिमंडलों के सामने एक Memorandum प्रस्तुत किया।
+
+इसमें शरणार्थियों और क्षेत्रीय मुद्दों से जुड़े सवाल रखे गए, ताकि सभी पक्ष अपनी स्थिति स्पष्ट कर सकें।
+
+आयोग का उद्देश्य बातचीत को आगे बढ़ाने के लिए एक व्यावहारिक आधार तैयार करना था।"
+
+Section 3: The Note of 12 September
+
+Narrator:
+
+"12 सितंबर 1949 को आयोग ने प्रतिनिधिमंडलों से अपने प्रस्तावों पर दोबारा विचार करने का अनुरोध किया।
+
+आयोग के अनुसार, प्रस्तुत क्षेत्रीय प्रस्ताव 12 मई के Protocol से जुड़े नक्शे में सामान्य समायोजन की सीमा से आगे जा रहे थे।
+
+आयोग को उम्मीद थी कि अक्टूबर में न्यूयॉर्क में काम दोबारा शुरू होने तक नए प्रस्ताव मिलेंगे।"
+
+Section 4: Economic Survey Mission
+
+Date: 23 August 1949
+
+Narrator:
+
+"इसी दौरान 23 अगस्त 1949 को आयोग ने एक Economic Survey Mission स्थापित करने का निर्णय लिया।
+
+इसका उद्देश्य युद्ध से प्रभावित देशों की आर्थिक स्थिति का अध्ययन करना था।
+
+मिशन को शरणार्थियों के पुनर्वास, रोजगार, आर्थिक और सामाजिक पुनर्वास तथा मुआवज़े से जुड़े आर्थिक उपायों पर सिफारिशें तैयार करनी थीं।"
+
+Section 5: What Does the Evidence Show?
+
+Narrator:
+
+"1949 की ये घटनाएँ दिखाती हैं कि संयुक्त राष्ट्र ने कूटनीतिक बातचीत और आर्थिक पुनर्वास के माध्यम से समाधान खोजने का प्रयास किया।
+
+लेकिन बातचीत, प्रस्ताव और आयोग की सिफारिशों को अंतिम समाधान नहीं समझना चाहिए।
+
+शरणार्थियों की वापसी और मुआवज़े का प्रश्न अभी भी एक महत्वपूर्ण लंबित मुद्दा था।"
+
+Historical Evidence
+
+Primary Document: UN Conciliation Commission for Palestine — Fourth Progress Report
+
+Document Symbol: A/992
+
+Document Date: 22 September 1949
+
+Reporting Period: 9 June to 15 September 1949
+
+Important Dates:
+
+- 18 July: Lausanne negotiations resumed.
+- 15 August: Commission submitted its memorandum.
+- 23 August: Economic Survey Mission established.
+- 12 September: Commission requested reconsideration of proposals.
+
+Official Sources:
+
+https://digitallibrary.un.org/record/1327937?ln=en
+
+https://www.un.org/unispal/document/auto-insert-186725/
+
+Closing Scene
+
+Narrator:
+
+"1949 का वर्ष समाप्त होने की ओर बढ़ रहा था।
+
+संयुक्त राष्ट्र की कोशिशें जारी थीं, लेकिन फिलिस्तीन के शरणार्थियों और उनके भविष्य से जुड़े सवाल अभी भी अनसुलझे थे।
+
+अब हमें देखना होगा कि 1949 के अंतिम महीनों में आयोग ने क्या कदम उठाए।"
+
+END OF CHAPTER 4
