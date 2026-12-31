@@ -723,3 +723,149 @@ Narrator:
 इस सवाल को समझने के लिए हमें संयुक्त राष्ट्र की आगे की रिपोर्टों और कूटनीतिक प्रयासों का अध्ययन करना होगा।"
 
 END OF CHAPTER 8
+
+CHAPTER 9: THE UNRESOLVED COMPENSATION QUESTION (1951–1961)
+
+Opening Scene
+
+Visuals:
+
+- United Nations archival documents.
+- Historical Palestinian land records.
+- Photographs of refugee families.
+- Maps of Palestine before and after 1948.
+
+Narrator:
+
+"1951 से 1961 के बीच संयुक्त राष्ट्र ने फिलिस्तीनी शरणार्थियों की संपत्ति और मुआवज़े के सवाल पर कई महत्वपूर्ण प्रयास किए।
+
+संपत्ति का मूल्यांकन किया गया।
+
+व्यक्तिगत मालिकों की पहचान के लिए तकनीकी काम शुरू हुआ।
+
+लेकिन इन प्रयासों के बावजूद मुआवज़े और वापसी का अंतिम समाधान नहीं निकल पाया।"
+
+Section 1: The 1951 Property Valuation
+
+Visual: UNCCP Tenth Progress Report.
+
+Narrator:
+
+"1951 में UN Conciliation Commission के Refugee Office ने अरब शरणार्थियों की छोड़ी गई अचल संपत्ति का मूल्यांकन किया।
+
+आयोग ने जमीन और उससे जुड़ी अचल संपत्ति का अनुमानित मूल्य लगभग 100 मिलियन फिलिस्तीनी पाउंड निर्धारित किया।
+
+इसके अलावा, चल संपत्ति का अनुमानित मूल्य लगभग 20 मिलियन फिलिस्तीनी पाउंड बताया गया।
+
+आयोग ने इन अनुमानों की सीमाओं को भी स्वीकार किया।
+
+उसका मानना था कि छोड़ी गई संपत्ति का मूल्य शरणार्थियों के प्रति इज़राइल सरकार का ऋण था।
+
+लेकिन यह एक सामूहिक मूल्यांकन था, व्यक्तिगत भुगतान का प्रमाण नहीं।"
+
+Section 2: The Failed Negotiations of 1951
+
+Visual: Paris Conference archival photographs.
+
+Narrator:
+
+"1951 में आयोग ने संबंधित सरकारों के सामने एक व्यापक प्रस्ताव रखा।
+
+इसमें शरणार्थियों की वापसी, मुआवज़ा, बैंक खातों की रिहाई और अन्य राजनीतिक मुद्दों पर समझौते का प्रयास किया गया।
+
+लेकिन आयोग संबंधित पक्षों को अपने प्रस्तावों पर सहमत नहीं करा पाया।
+
+अंततः आयोग ने स्वीकार किया कि अपने तीन वर्षों के प्रयासों के बावजूद वह अपने मुख्य कार्य में पर्याप्त प्रगति नहीं कर पाया था।"
+
+Section 3: The Technical Office — 1952
+
+Visuals:
+
+- Historical land registers.
+- Property ownership records.
+- United Nations technical documents.
+
+Narrator:
+
+"1952 में संयुक्त राष्ट्र ने एक और महत्वपूर्ण कदम उठाया।
+
+आयोग ने व्यक्तिगत अरब संपत्तियों की पहचान और मूल्यांकन के लिए एक Technical Office स्थापित किया।
+
+यह कार्यालय 1952 के अंतिम महीनों में न्यूयॉर्क में स्थापित हुआ।
+
+इसका काम था पुराने भूमि रिकॉर्ड और अन्य दस्तावेज़ों के आधार पर प्रत्येक संपत्ति की पहचान, स्वामित्व और मूल्य का रिकॉर्ड तैयार करना।
+
+इस परियोजना का उद्देश्य भविष्य में व्यक्तिगत मुआवज़े के दावों की जाँच के लिए एक व्यवस्थित आधार तैयार करना था।"
+
+Section 4: The 1961 Initiative
+
+Visual: United Nations documents from 1961.
+
+Narrator:
+
+"1961 में आयोग ने शरणार्थियों के प्रश्न पर एक Special Representative नियुक्त किया।
+
+उसने मध्य पूर्व का दौरा किया और संबंधित सरकारों से बातचीत की।
+
+इसके बाद शरणार्थियों की वापसी और पुनर्वास से संबंधित एक Pilot Project का प्रस्ताव तैयार किया गया।
+
+लेकिन इस पहल से भी कोई अंतिम समझौता नहीं हो पाया।"
+
+Section 5: What Does the Historical Record Show?
+
+Narrator:
+
+"1951 से 1961 तक संयुक्त राष्ट्र ने कई अलग-अलग तरीकों से समस्या का समाधान खोजने का प्रयास किया।
+
+संपत्ति का मूल्यांकन किया गया।
+
+व्यक्तिगत स्वामित्व के रिकॉर्ड तैयार किए गए।
+
+शरणार्थियों की वापसी और पुनर्वास के विकल्पों पर चर्चा हुई।
+
+लेकिन इन दस्तावेज़ों में दर्ज प्रयासों को वास्तविक मुआवज़े या पूर्ण वापसी का प्रमाण नहीं माना जा सकता।
+
+यही इस ऐतिहासिक विवाद का एक महत्वपूर्ण पहलू है।"
+
+Section 6: Primary Historical Evidence
+
+Document 1: UNCCP Tenth Progress Report.
+
+Date: 1951.
+
+Official Source:
+https://www.un.org/unispal/en/document/auto-insert-186738
+
+Document 2: UNCCP Report on Progress in Identification and Valuation of Arab Refugee Property.
+
+Date: 1952.
+
+Official Source:
+https://www.un.org/unispal/sites/default/files/archive/4021997203DB9E94852561020076055F.pdf
+
+Document 3: UNCCP Nineteenth Progress Report and Special Representative Report.
+
+Date: 1961.
+
+Official Source:
+https://www.un.org/unispal/en/document/auto-insert-176309
+
+Research Note
+
+The 1951 figures were global estimates, not verified individual compensation payments.
+
+The Technical Office's identification and valuation work continued beyond 1961.
+
+The 1961 repatriation and resettlement initiative did not result in a final agreement.
+
+Closing Scene
+
+Narrator:
+
+"दस वर्षों के प्रयासों के बाद भी फिलिस्तीनी शरणार्थियों का सवाल पूरी तरह हल नहीं हुआ था।
+
+लेकिन संयुक्त राष्ट्र के पास अब हजारों संपत्तियों से जुड़े ऐतिहासिक रिकॉर्ड और मूल्यांकन संबंधी दस्तावेज़ मौजूद थे।
+
+अब हमें समझना होगा कि UNRWA ने इस लंबे शरणार्थी संकट में क्या भूमिका निभाई और आज तक उसका काम क्यों जारी है।"
+
+END OF CHAPTER 9
