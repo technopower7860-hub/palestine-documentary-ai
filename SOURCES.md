@@ -119,3 +119,14 @@ Source Record: UN Conciliation Commission for Palestine – Third Progress Repor
 - Limitations / caveats: Participation in meetings does not prove that a final peace settlement was achieved.
 - Verification status: Verified against the original UN report.
 - Official URL: https://digitallibrary.un.org/record/1327837
+Source Record: Lausanne Protocol – 12 May 1949
+
+- Organization / author: United Nations Conciliation Commission for Palestine.
+- Document reference: Third Progress Report, A/927, Annex.
+- Protocol date: 12 May 1949.
+- Location: Lausanne, Switzerland.
+- Participants: Egypt, Jordan, Lebanon, Syria and Israel, in separate protocols with the Commission.
+- Claims supported: The delegations accepted the use of the attached 1947 UN Partition Plan map as a basis for discussions concerning territorial adjustments, refugee rights and property preservation.
+- Limitations / caveats: The protocol established a basis for discussions, not a final peace settlement.
+- Verification status: Verified against the official UN report.
+- Official URL: https://digitallibrary.un.org/record/1327837
