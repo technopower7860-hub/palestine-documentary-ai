@@ -2503,3 +2503,78 @@ Key Documents:
 - UN Security Council Resolution 2334 (2016).
 - UN Document S/RES/2334 (2016).
 - Security Council Meeting Record S/PV.7853.
+
+Chapter 34: Jerusalem and the United States Embassy Decision (2017–2018)
+
+1. Background
+
+Jerusalem has deep religious, historical and political significance for Jews, Christians and Muslims.
+
+Its final status has remained one of the most sensitive issues in the Israeli-Palestinian conflict.
+
+International negotiations and United Nations resolutions have repeatedly addressed the city's status.
+
+2. United States Announcement — 6 December 2017
+
+On 6 December 2017, US President Donald Trump announced that the United States would recognize Jerusalem as the capital of Israel.
+
+He also instructed the US State Department to begin preparations to relocate the American Embassy from Tel Aviv to Jerusalem.
+
+The announcement generated significant international debate and concern about its possible impact on the peace process.
+
+3. United Nations Response
+
+On 8 December 2017, the UN Security Council held a meeting to discuss the announcement.
+
+The United Nations reaffirmed its position that Jerusalem's status should be determined through negotiations between the parties, in accordance with relevant UN resolutions.
+
+4. General Assembly Resolution ES-10/19
+
+On 21 December 2017, the UN General Assembly adopted Resolution ES-10/19, titled "Status of Jerusalem."
+
+The voting results were:
+
+- In favour: 128 countries.
+- Against: 9 countries.
+- Abstentions: 35 countries.
+
+The resolution reaffirmed that decisions and actions intended to change the character, status or demographic composition of Jerusalem had no legal effect under the position expressed by the General Assembly.
+
+It also called upon all states to refrain from establishing diplomatic missions in Jerusalem.
+
+5. Relocation of the US Embassy — 2018
+
+On 14 May 2018, the United States officially opened its embassy in Jerusalem after relocating it from Tel Aviv.
+
+The decision was welcomed by the Israeli Government but strongly criticised by Palestinian leaders and several other governments.
+
+The event further intensified international debate about Jerusalem's status.
+
+6. International Reactions
+
+Different countries expressed different positions.
+
+Some governments supported the US decision, while others opposed it and reaffirmed the international consensus that Jerusalem's final status should be resolved through negotiations.
+
+The United Nations continued to emphasise the importance of a negotiated settlement and the two-state solution.
+
+7. Historical Significance
+
+The events of 2017 and 2018 became an important chapter in the diplomatic history of Jerusalem.
+
+They highlighted disagreements within the international community over recognition, diplomacy and the city's future political status.
+
+The issue remained closely connected to negotiations concerning borders, security and Palestinian statehood.
+
+8. Conclusion
+
+The United States decision to recognize Jerusalem as Israel's capital and relocate its embassy created a major international diplomatic controversy.
+
+The UN General Assembly's adoption of Resolution ES-10/19 demonstrated substantial international support for treating Jerusalem's final status as an issue to be resolved through negotiations.
+
+Key Documents:
+
+- US Presidential Announcement (6 December 2017).
+- UN General Assembly Resolution ES-10/19 (21 December 2017).
+- UN Security Council Meeting Record, 8 December 2017.
+- UN Document A/73/35.
