@@ -1437,3 +1437,75 @@ Isne 1990s ke Middle East peace process ki foundation rakhi.
 Lekin conference se Palestinian refugee question, Jerusalem, settlements aur final borders ka permanent solution nahi nikla.
 
 Research Note: Madrid Conference 30 October se 1 November 1991 tak hui. Yeh United States aur Soviet Union ke joint sponsorship mein thi, United Nations ke direct auspices mein nahi. UN Secretary-General ka representative observer ke roop mein present tha. Palestinian delegation ki joint Jordanian-Palestinian structure ko accurately explain karein.
+
+Chapter 21: Oslo Accords — Israel aur PLO ke Beech Mutual Recognition (1993)
+
+1. Oslo Negotiations ka Background
+
+1991 ki Madrid Peace Conference ke baad Israel aur Palestinian representatives ke beech diplomatic negotiations shuru hui.
+
+1993 mein Norway ki madad se Israel aur PLO ke representatives ne secret negotiations ki. In talks ka purpose conflict ko political negotiations ke zariye resolve karne ka framework banana tha.
+
+2. Mutual Recognition — September 1993
+
+9 September 1993 ko Yasser Arafat ne Israeli Prime Minister Yitzhak Rabin ko letter bheja.
+
+Is letter mein PLO ne:
+
+- Israel ke peace aur security mein exist karne ke right ko recognize kiya.
+- UN Security Council Resolutions 242 aur 338 accept kiye.
+- Terrorism aur doosri violent activities ko renounce karne ka commitment diya.
+- Palestinian National Charter ke inconsistent provisions mein changes karne ka commitment diya.
+
+Jawab mein 10 September 1993 ko Yitzhak Rabin ne PLO ko Palestinian people ka representative recognize kiya aur uske saath negotiations shuru karne ka decision announce kiya.
+
+3. Oslo Accord par Signature — 13 September 1993
+
+13 September 1993 ko Washington D.C. ke White House mein Israel aur PLO ne Declaration of Principles on Interim Self-Government Arrangements sign kiya.
+
+Is agreement ko commonly Oslo Accord ya Oslo I kaha jaata hai.
+
+Signing ceremony mein US President Bill Clinton, Israeli Prime Minister Yitzhak Rabin aur PLO Chairman Yasser Arafat present the.
+
+United States aur Russia ne agreement ke witnesses ke roop mein role nibhaya.
+
+4. Agreement ke Main Provisions
+
+Oslo Accord ke important provisions the:
+
+1. West Bank aur Gaza Strip mein Palestinian interim self-government authority establish karna.
+2. Palestinian Council ke elections karwana.
+3. Transitional period ko maximum five years tak rakhna.
+4. Palestinian civil administration ki kuch responsibilities transfer karna.
+5. Permanent settlement ke liye further negotiations karna.
+
+5. Final Status ke Unresolved Issues
+
+Agreement mein kuch major questions ko future negotiations ke liye reserve kiya gaya:
+
+- Jerusalem ka status.
+- Palestinian refugees ka question.
+- Israeli settlements.
+- Security arrangements.
+- Borders.
+- Palestinian statehood.
+
+In issues ka permanent solution Oslo I mein finalize nahi hua tha.
+
+6. Palestinian Authority ka Raasta
+
+Oslo process ke baad 1994 mein Gaza-Jericho Agreement sign hua.
+
+Iske through Palestinian Authority (PA) ke establishment aur Palestinian areas mein limited self-government arrangements ko implement karne ka process aage badha.
+
+1995 mein Oslo II Agreement ne West Bank mein administrative arrangements ko aur detail mein define kiya.
+
+Historical Significance
+
+Oslo Accords ne Israel aur PLO ke beech direct diplomatic recognition aur negotiations ka ek naya phase shuru kiya.
+
+Lekin yeh final peace treaty nahi thi. Yeh interim self-government arrangements aur future negotiations ka framework tha.
+
+Palestinian refugees, Jerusalem, settlements, borders aur sovereignty jaise major issues unresolved rahe.
+
+Research Note: Mutual recognition letters 9–10 September 1993 ke hain, jabki Declaration of Principles 13 September 1993 ko sign hui. Oslo I ko final peace agreement ya independent Palestinian state ki establishment ke roop mein describe nahi karna chahiye.
