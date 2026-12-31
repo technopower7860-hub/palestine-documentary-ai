@@ -506,3 +506,110 @@ Narrator:
 यह प्रस्ताव था Resolution 394 (V)।"
 
 END OF CHAPTER 6
+
+CHAPTER 7: UN RESOLUTION 394 (V) — 1950
+
+Opening Scene
+
+Visuals:
+
+- United Nations General Assembly, 1950.
+- Original Resolution 394 (V) document.
+- Historical photographs of Palestinian refugees.
+
+Narrator:
+
+"14 दिसंबर 1950।
+
+संयुक्त राष्ट्र महासभा में फिलिस्तीन के शरणार्थियों का सवाल एक बार फिर सामने आया।
+
+इस दिन महासभा ने Resolution 394 (V) अपनाया।
+
+यह प्रस्ताव 1948 के Resolution 194 (III) को आगे बढ़ाने की दिशा में एक महत्वपूर्ण कदम था।"
+
+Section 1: The Unresolved Questions
+
+Visual: Original UN Resolution 394 (V).
+
+Narrator:
+
+"इस प्रस्ताव में संयुक्त राष्ट्र ने चिंता व्यक्त की कि संबंधित पक्षों के बीच अंतिम समझौता नहीं हो पाया था।
+
+शरणार्थियों की वापसी, पुनर्वास, आर्थिक और सामाजिक पुनर्वास तथा मुआवज़े का भुगतान भी पूरा नहीं हुआ था।
+
+महासभा ने माना कि शरणार्थियों का प्रश्न तत्काल ध्यान देने योग्य था।"
+
+Section 2: Establishment of a Refugee Office
+
+Narrator:
+
+"Resolution 394 (V) के दूसरे महत्वपूर्ण प्रावधान में UN Conciliation Commission को एक विशेष कार्यालय स्थापित करने का निर्देश दिया गया।
+
+इस कार्यालय की जिम्मेदारियों में शामिल था:
+
+- मुआवज़े का आकलन करने की व्यवस्था।
+- मुआवज़े के भुगतान की व्यवस्था।
+- Resolution 194 के Paragraph 11 के अन्य उद्देश्यों को लागू करने के व्यावहारिक उपाय तलाशना।
+- शरणार्थियों के अधिकारों, संपत्ति और हितों की सुरक्षा के लिए संबंधित पक्षों से बातचीत जारी रखना।"
+
+Section 3: Protection Against Discrimination
+
+Narrator:
+
+"प्रस्ताव के तीसरे प्रावधान में संबंधित सरकारों से कहा गया कि शरणार्थियों के साथ किसी भी प्रकार का कानूनी या वास्तविक भेदभाव नहीं होना चाहिए।
+
+यह प्रावधान उन शरणार्थियों के लिए था जो वापस लौटते या किसी अन्य स्थान पर पुनर्वासित होते।"
+
+Section 4: Historical Significance
+
+Narrator:
+
+"Resolution 394 (V) का महत्व केवल एक और प्रस्ताव पारित होने में नहीं था।
+
+इसमें संयुक्त राष्ट्र ने स्वीकार किया कि 1948 में उठाए गए शरणार्थियों से जुड़े मुद्दे अब भी अनसुलझे थे।
+
+इसने मुआवज़े और शरणार्थियों की संपत्ति के अधिकारों पर संस्थागत काम को आगे बढ़ाने का निर्देश दिया।
+
+लेकिन निर्देश जारी होना और उनका पूरी तरह लागू होना दो अलग-अलग बातें थीं।"
+
+Section 5: Primary Historical Evidence
+
+Organization: United Nations General Assembly
+
+Document: Resolution 394 (V)
+
+Document Symbol: A/RES/394(V)
+
+Adoption Date: 14 December 1950
+
+Meeting: 325th Plenary Meeting
+
+Main Subjects:
+
+- Repatriation of refugees.
+- Resettlement.
+- Economic and social rehabilitation.
+- Compensation.
+- Protection of refugee property and rights.
+
+Official Sources:
+
+https://digitallibrary.un.org/record/209554?ln=en
+
+https://www.un.org/unispal/en/document/auto-insert-179612
+
+Research Note
+
+This resolution records the General Assembly's decisions and concerns as of December 1950. It does not prove that compensation was subsequently paid in full or that all refugees were able to return.
+
+Closing Scene
+
+Narrator:
+
+"1950 में संयुक्त राष्ट्र ने शरणार्थियों के अधिकारों और मुआवज़े के लिए एक और संस्थागत कदम उठाया।
+
+लेकिन इतिहास का यह सवाल अभी समाप्त नहीं हुआ था।
+
+अब हमें समझना होगा कि संयुक्त राष्ट्र ने आने वाले वर्षों में शरणार्थियों की संपत्ति और मुआवज़े के मुद्दे पर क्या काम किया।"
+
+END OF CHAPTER 7
