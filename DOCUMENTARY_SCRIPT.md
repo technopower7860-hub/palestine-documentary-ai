@@ -1509,3 +1509,70 @@ Lekin yeh final peace treaty nahi thi. Yeh interim self-government arrangements 
 Palestinian refugees, Jerusalem, settlements, borders aur sovereignty jaise major issues unresolved rahe.
 
 Research Note: Mutual recognition letters 9–10 September 1993 ke hain, jabki Declaration of Principles 13 September 1993 ko sign hui. Oslo I ko final peace agreement ya independent Palestinian state ki establishment ke roop mein describe nahi karna chahiye.
+
+Chapter 22: Oslo II Agreement — West Bank ke Areas A, B aur C (1995)
+
+1. Oslo II Agreement ka Background
+
+1993 ke Oslo Accord ke baad Israel aur PLO ke beech negotiations jaari rahi.
+
+In negotiations ka agla major result 28 September 1995 ko saamne aaya, jab Washington, D.C. mein Israeli-Palestinian Interim Agreement sign hua.
+
+Is agreement ko Oslo II ke naam se jaana jaata hai.
+
+2. West Bank ka Administrative Division
+
+Oslo II ke tahat West Bank ko teen administrative areas mein divide kiya gaya:
+
+Area A:
+
+- Palestinian Authority ko civil administration aur internal security ki responsibility di gayi.
+- Ismein major Palestinian cities ke populated areas shamil the.
+
+Area B:
+
+- Palestinian Authority ko civil administration aur Palestinians ke liye public order ki responsibility di gayi.
+- Israel ne security ke liye overriding responsibility retain ki.
+
+Area C:
+
+- Is area mein Israel ne civil aur security matters par jurisdiction retain ki, agreement mein specified exceptions ke saath.
+- Ismein Israeli settlements aur kai rural areas shamil the.
+
+3. Area C ka Importance
+
+Area C West Bank ka sabse bada administrative area tha. United Nations ke historical analysis ke mutabik, yeh West Bank ke lagbhag 60 percent territory ko cover karta hai.
+
+Is area mein settlements, agricultural land aur natural resources ke important areas shamil hain.
+
+4. Palestinian Authority ki Responsibilities
+
+Oslo II ne Palestinian Authority ko kuch areas mein civil administration aur public services chalane ki responsibilities di.
+
+Inmein education, healthcare, local administration aur public order se related responsibilities shamil thi.
+
+Lekin authority har area mein ek jaisi nahi thi. A, B aur C mein responsibilities alag-alag rakhi gayi thi.
+
+5. Final Status Negotiations
+
+Oslo II ek interim agreement tha, permanent peace settlement nahi.
+
+Agreement mein Jerusalem, refugees, settlements, security arrangements aur borders jaise major issues ko final-status negotiations ke liye reserve kiya gaya.
+
+Permanent-status negotiations ko 4 May 1996 se pehle shuru karne ka provision tha.
+
+6. Agreement ki Long-Term Importance
+
+Oslo II ke through West Bank ka administrative structure establish hua.
+
+Lekin proposed interim arrangements ke permanent political settlement mein convert hone ki process complete nahi ho saki.
+
+Isliye Areas A, B aur C ka division Palestinian political aur territorial situation ka ek important part bana raha.
+
+Historical Significance
+
+Oslo II ne Palestinian Authority ko limited self-government ki responsibilities di, lekin West Bank mein jurisdiction aur security responsibilities ko geographically divide bhi kiya.
+
+Yeh agreement Palestinian self-government ke development aur unresolved final-status questions dono ko samajhne ke liye important hai.
+
+Research Note: Oslo II 28 September 1995 ko Washington, D.C. mein sign hua. Areas A, B aur C ki responsibilities ko agreement ke Articles XI, XIII aur XVII ke basis par explain karein. Is agreement ko independent Palestinian state ki establishment ke roop mein present na karein.
