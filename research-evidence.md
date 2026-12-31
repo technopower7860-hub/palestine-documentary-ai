@@ -80,3 +80,15 @@ Date| Research Activity| Result
 7. Publication Rule
 
 Koi bhi important claim final documentary mein tabhi use karo jab uska source, context aur verification status check ho chuka ho. Agar evidence incomplete ho, toh uncertainty ko narration ya on-screen note mein clearly explain karo.
+
+Evidence Record: UN General Assembly Resolution 181 (II)
+
+- Claim ID: HIST-1947-001
+- Claim: On 29 November 1947, the UN General Assembly recommended the adoption and implementation of a partition plan with economic union for the future government of Palestine.
+- Event date: 29 November 1947
+- Primary source: United Nations, General Assembly Resolution 181 (II), “Future government of Palestine.”
+- Source URL: https://www.un.org/unispal/en/document/auto-insert-185393
+- Evidence: The resolution text states: “Recommends to the United Kingdom ... and to all other Members of the United Nations the adoption and implementation ... of the Plan of Partition with Economic Union.”
+- Verification status: Partially verified — primary document checked; voting record and historical implementation require separate verification.
+- Limitation: A recommendation to adopt a plan does not by itself establish that the plan was fully implemented.
+- Review date: 31 December 2026
