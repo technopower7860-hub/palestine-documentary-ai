@@ -1,0 +1,42 @@
+# Research sources
+
+Use these sources as starting points. Open the original document or report, check its date and scope, and cite the specific item used. A homepage alone is not evidence for a particular statistic.
+
+## United Nations and humanitarian reporting
+
+- UN Office for the Coordination of Humanitarian Affairs (OCHA): https://www.ochaopt.org/
+- UN Relief and Works Agency for Palestine Refugees (UNRWA): https://www.unrwa.org/
+- UN Human Rights Office (OHCHR): https://www.ohchr.org/
+- UNICEF – State of Palestine: https://www.unicef.org/appeals/state-of-palestine
+- World Health Organization – occupied Palestinian territory: https://www.emro.who.int/opt/
+- UN Digital Library: https://digitallibrary.un.org/
+- UN General Assembly: https://www.un.org/en/ga/
+- UN Security Council: https://www.un.org/securitycouncil/
+
+## International law
+
+- International Court of Justice: https://www.icj-cij.org/
+- International Criminal Court: https://www.icc-cpi.int/
+
+Read the actual orders, judgments, warrants, and procedural documents. Clearly distinguish allegations, provisional measures, arrest warrants, advisory opinions, and final judgments.
+
+## Historical research and archives
+
+- United Nations – Question of Palestine: https://www.un.org/unispal/
+- UK National Archives: https://www.nationalarchives.gov.uk/
+- Library of Congress: https://www.loc.gov/
+- British Library: https://www.bl.uk/
+- Institute for Palestine Studies: https://www.palestine-studies.org/
+
+## Source log template
+
+For each source record:
+
+- Organization / author:
+- Exact report or document title:
+- Publication date:
+- URL:
+- Reporting period and geographic scope:
+- Claim(s) supported:
+- Limitations / caveats:
+- Date accessed:
