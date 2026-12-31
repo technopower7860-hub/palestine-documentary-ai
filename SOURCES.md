@@ -130,3 +130,16 @@ Source Record: Lausanne Protocol – 12 May 1949
 - Limitations / caveats: The protocol established a basis for discussions, not a final peace settlement.
 - Verification status: Verified against the official UN report.
 - Official URL: https://digitallibrary.un.org/record/1327837
+Source Record: UN Conciliation Commission for Palestine – Fourth Progress Report (A/992)
+
+- Organization / author: United Nations Conciliation Commission for Palestine.
+- Document title: Fourth Progress Report.
+- Document symbol: A/992.
+- Publication date: 22 September 1949.
+- Reporting period: 9 June to 15 September 1949.
+- Relevant section: A. Conciliation.
+- Claims supported: The report records the resumption of Lausanne negotiations on 18 July 1949, discussions concerning refugees and territorial questions, and the Commission's memorandum of 15 August 1949.
+- Further development: On 12 September 1949, the Commission sent a note asking the parties to reconsider important issues and submit new proposals.
+- Limitations / caveats: The report documents negotiations and diplomatic efforts; it does not establish that a final settlement was achieved.
+- Verification status: Verified against the original UN report.
+- Official URL: https://digitallibrary.un.org/record/1327937
