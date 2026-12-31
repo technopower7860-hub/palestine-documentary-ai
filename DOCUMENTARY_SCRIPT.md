@@ -2124,3 +2124,117 @@ Key Documents:
 - Mecca Agreement (8 February 2007).
 - UN OCHA Humanitarian Monitor, June 2007.
 - UN Secretary-General Report on Assistance to the Palestinian People (2007).
+
+Chapter 30: Gaza Conflict (2008–2009) and the Goldstone Report
+
+1. Background
+
+By 2008, the situation in the Gaza Strip had become increasingly difficult.
+
+The blockade and restrictions on movement and trade had affected the economy and everyday life of civilians.
+
+A ceasefire between Israel and Hamas had been in effect since June 2008, but tensions and attacks continued.
+
+In December 2008, the ceasefire broke down and a major military conflict began.
+
+2. Operation Cast Lead — December 2008
+
+On 27 December 2008, Israel launched a military operation in the Gaza Strip known as Operation Cast Lead.
+
+The conflict continued until 18 January 2009.
+
+The military operation caused extensive destruction and a serious humanitarian crisis.
+
+Palestinian armed groups also launched rockets and mortars towards southern Israel, creating serious risks for civilians there.
+
+3. United Nations Security Council Resolution 1860 (2009)
+
+On 8 January 2009, the United Nations Security Council adopted Resolution 1860.
+
+The resolution:
+
+- Called for an immediate, durable and fully respected ceasefire.
+- Called for the withdrawal of Israeli forces from Gaza.
+- Emphasised the need for humanitarian assistance.
+- Called for the reopening of border crossings.
+- Supported efforts towards a lasting political settlement.
+
+The resolution received 14 votes in favour, while the United States abstained.
+
+4. Humanitarian Consequences
+
+The conflict had serious consequences for civilians in Gaza.
+
+United Nations agencies reported widespread damage to homes, schools, hospitals and public infrastructure.
+
+The disruption affected:
+
+- Access to healthcare.
+- Education and schools.
+- Water and sanitation services.
+- Employment and economic activity.
+- Access to food and essential supplies.
+
+The humanitarian situation became a major concern for the international community.
+
+5. United Nations Fact-Finding Mission — 2009
+
+On 3 April 2009, the President of the UN Human Rights Council established an independent Fact-Finding Mission to investigate possible violations of international human rights law and international humanitarian law connected with the conflict.
+
+The mission was led by Justice Richard Goldstone of South Africa.
+
+Its other members were:
+
+- Christine Chinkin
+- Hina Jilani
+- Desmond Travers
+
+The mission investigated allegations concerning the conduct of both Israeli forces and Palestinian armed groups.
+
+6. The Goldstone Report — September 2009
+
+On 15 September 2009, the mission released its report.
+
+The report was formally presented and discussed at the Human Rights Council in September 2009.
+
+It documented serious allegations and concluded that there was evidence of violations of international humanitarian law and human rights law by both sides.
+
+The report recommended further investigations and accountability for those responsible.
+
+The report became widely known as the Goldstone Report.
+
+7. International Debate and Accountability
+
+The report generated significant international debate.
+
+It raised important questions about:
+
+- Protection of civilians during armed conflicts.
+- Respect for international humanitarian law.
+- Accountability for alleged violations.
+- Independent investigations.
+- The responsibilities of governments and armed groups.
+
+The report was an investigative finding, not a criminal court judgment or conviction.
+
+In 2011, Richard Goldstone published a further article discussing aspects of the report and subsequent investigations. The other members of the mission did not share all of his later assessments.
+
+8. Historical Significance
+
+The 2008–2009 Gaza conflict became an important subject of international legal and humanitarian discussion.
+
+Resolution 1860 demonstrated the Security Council's call for a ceasefire and humanitarian access.
+
+The Goldstone Report brought international attention to allegations of violations by both sides and the need for accountability.
+
+9. Conclusion
+
+The Gaza conflict of 2008–2009 was a major turning point in the modern history of the Israeli-Palestinian conflict.
+
+The United Nations response highlighted the importance of protecting civilians, respecting international law and pursuing a lasting political solution.
+
+Key Documents:
+
+- UN Security Council Resolution 1860 (2009).
+- UN Human Rights Council Resolution S-9/1 (2009).
+- UN Fact-Finding Mission Report A/HRC/12/48 (2009), commonly known as the Goldstone Report.
