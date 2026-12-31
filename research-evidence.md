@@ -114,7 +114,7 @@ Evidence Record: UN General Assembly Resolution 194 (III)
 
 
 
-- Official PDF: https://digitallibrary.un.org/record/210025?ln=en
+- - Official UN document record: https://digitallibrary.un.org/record/210025?ln=en
 - Verification status: Partially verified — original UN resolution and Paragraph 11 checked; implementation history and legal interpretation require separate research.
 
 - Limitation: The resolution's text establishes what the General Assembly resolved; it does not by itself prove the subsequent implementation of its provisions.
