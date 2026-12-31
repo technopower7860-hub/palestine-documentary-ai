@@ -76,3 +76,16 @@ Source Record: UN Mediator Progress Report (A/648)
 - Evidence limitations: This is a contemporary historical UN report. Its statements reflect the mediator's reporting and assessment at the time. Individual figures and historical claims require corroboration from additional independent sources.
 - Verification status: Partially verified
 - Date accessed: 31 December 2026
+
+Source Record: UN Conciliation Commission for Palestine — First Progress Report (A/819)
+
+- Organization / author: United Nations Conciliation Commission for Palestine
+- Document title: First Progress Report
+- Document symbol: A/819
+- Publication date: 15 March 1949
+- Reporting period and geographic scope: Initial activities of the Commission concerning Palestine.
+- URL: https://digitallibrary.un.org/record/1327789?ln=en
+- Claim(s) supported: Documents the Commission's establishment, initial work and efforts to bring the concerned governments into negotiations.
+- Limitations / caveats: This report records the Commission's activities and does not establish that a final settlement was achieved.
+- Verification status: Partially verified
+- Date accessed: 31 December 2026
